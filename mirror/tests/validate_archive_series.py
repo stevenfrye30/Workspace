@@ -5,6 +5,9 @@ import json, subprocess, sys, time, atexit
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
+sys.stdout.reconfigure(encoding="utf-8")
+sys.stderr.reconfigure(encoding="utf-8")
+
 ROOT = Path(__file__).resolve().parents[2]
 PORT = 8161
 srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORT), "--bind", "127.0.0.1"],

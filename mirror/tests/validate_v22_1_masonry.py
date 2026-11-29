@@ -9,6 +9,9 @@ from zoneinfo import ZoneInfo
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
+sys.stdout.reconfigure(encoding="utf-8")
+sys.stderr.reconfigure(encoding="utf-8")
+
 ROOT = str(Path(__file__).resolve().parents[2])
 PORT = 8144
 BASE = f"http://127.0.0.1:{PORT}/mirror/"
@@ -103,8 +106,13 @@ with sync_playwright() as pw:
 
     # Midnight rollover, on its own page with a fake clock: park at 23:59 and
     # let the app's own minute-interval carry the chip across the day line.
+    # base_night must carry the context's own tzinfo: clock.install() turns a
+    # naive datetime into an instant via the HOST machine's local zone, not
+    # the browser context's timezone_id, so on a host whose zone isn't
+    # Indianapolis the installed clock silently lands on the wrong side of
+    # midnight before the test ever fast-forwards it.
     page2 = ctx.new_page()
-    base_night = datetime(2026, 9, 1, 23, 59, 0)
+    base_night = datetime(2026, 9, 1, 23, 59, 0, tzinfo=ZoneInfo(TZ))
     page2.clock.install(time=base_night)
     page2.goto(BASE, wait_until="load"); page2.wait_for_timeout(300)
     before = page2.locator("#dayBtn").text_content()

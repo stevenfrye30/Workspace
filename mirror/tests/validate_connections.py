@@ -5,6 +5,9 @@ import json, subprocess, sys, time, atexit
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
+sys.stdout.reconfigure(encoding="utf-8")
+sys.stderr.reconfigure(encoding="utf-8")
+
 ROOT = str(Path(__file__).resolve().parents[2])
 PORT = 8137
 BASE = f"http://127.0.0.1:{PORT}/mirror/"
