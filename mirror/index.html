@@ -5179,6 +5179,13 @@ const DOORS = [
   // because a 404 is worse than an honest wait.
   { ic: '🌆', name: 'Milwaukee', url: '../milwaukee/' },
   { ic: '📰', name: 'News',      url: '../news/',      pending: true },
+  // Added 2026-12-05 (ARCHITECTURE.md §2.5): Atlas and Digital-Archive are
+  // sibling institutional layers, not workspace-hub worlds — each is its
+  // own repo with its own Pages site, so these are absolute URLs rather
+  // than ../ paths. Workspace itself already has the "← Workspace" link
+  // in the foot, so it doesn't need a door here too.
+  { ic: '🗺️', name: 'Atlas',           url: 'https://stevenfrye30.github.io/Atlas/' },
+  { ic: '🏛️', name: 'Digital Archive', url: 'https://stevenfrye30.github.io/Digital-Archive/' },
 ];
 /** Only ever emit a link we'd be willing to click. */
 function safeUrl(raw) {
