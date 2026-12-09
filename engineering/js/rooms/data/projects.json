@@ -1,0 +1,36 @@
+{
+ "_schema": "Room content. See electronics.json for the trust-boundary note.",
+ "_note": "Each card's 'note' lists generic needs in the same plain language as a Workshop blueprint in the private Inventory app. No possession data lives here — only Inventory's own private data/inventory.json knows what you actually own.",
+ "cards": [
+  {
+   "name": "Blink an LED with a pushbutton",
+   "body": "The classic first circuit: a button controls an LED through a microcontroller, instead of wiring them directly together. Covers digital input, digital output, and a pull-up resistor.",
+   "note": "<b>Difficulty:</b> beginner. <b>Needs:</b> Arduino Uno (or similar), breadboard, LED, 220 Ω resistor, pushbutton, 10 kΩ resistor, jumper wires. <b>Concepts:</b> Electronics, Arduino &amp; Raspberry Pi."
+  },
+  {
+   "name": "Read temperature with a thermistor",
+   "body": "A thermistor's resistance changes with temperature. Read it through a voltage divider into an analog input, and convert the reading to a temperature.",
+   "note": "<b>Difficulty:</b> beginner–intermediate. <b>Needs:</b> Arduino Uno, breadboard, NTC thermistor, 10 kΩ resistor, jumper wires. <b>Concepts:</b> Electronics (voltage divider), Arduino (analog input). The ELEGOO starter-kit lesson PDF for the MF52D thermistor (<code>Documents/___Fun - Play/ELEGOO Super Starter Kit for UNO....zip</code>) covers this exact part."
+  },
+  {
+   "name": "Weigh something with a load cell",
+   "body": "A load cell outputs a tiny voltage change under load — too small to read directly, so an HX711 amplifier module converts it to a signal the microcontroller can read cleanly.",
+   "note": "<b>Difficulty:</b> intermediate. <b>Needs:</b> load cell, HX711 amplifier module, Arduino Uno, breadboard, jumper wires. <b>Concepts:</b> Electronics, Arduino. Directly relevant if you're populating Inventory's own load-cell/sensor category."
+  },
+  {
+   "name": "Build a voltage-divider sensor circuit",
+   "body": "Wire two resistors as a divider on a breadboard and measure the output with a multimeter at a few different input voltages — the hands-on companion to the Electronics room's divider card.",
+   "note": "<b>Difficulty:</b> beginner. <b>Needs:</b> breadboard, two resistors, multimeter, 9 V battery (or bench supply). <b>Concepts:</b> Electronics."
+  },
+  {
+   "name": "Model and print a parametric part in OpenSCAD",
+   "body": "Write a small OpenSCAD script with a few named variables (size, thickness, hole spacing), then reprint it at a different size by changing numbers, not redrawing geometry.",
+   "note": "<b>Difficulty:</b> beginner. <b>Needs:</b> computer with OpenSCAD, 3D printer, filament (PLA is the easiest start). <b>Concepts:</b> CAD &amp; 3D Printing. OpenSCAD is already installed and in use — see your own files in <code>Documents/3D printing/*.scad</code> for real examples to start from."
+  },
+  {
+   "name": "Design and print an enclosure for a board",
+   "body": "Measure a real microcontroller or sensor board with calipers, then design a snug enclosure around it — mounting posts, a cutout for the USB/power connector, and enough wall thickness to actually be rigid.",
+   "note": "<b>Difficulty:</b> intermediate. <b>Needs:</b> CAD software, 3D printer, filament, calipers. <b>Concepts:</b> Mechanical &amp; Materials (wall thickness/stiffness), CAD &amp; 3D Printing."
+  }
+ ]
+}

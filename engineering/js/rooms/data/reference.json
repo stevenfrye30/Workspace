@@ -1,0 +1,50 @@
+{
+ "_schema": "Room content. See electronics.json for the trust-boundary note.",
+ "cards": [
+  {
+   "name": "SI prefixes",
+   "body": "pico (p) 10⁻¹² · nano (n) 10⁻⁹ · micro (µ) 10⁻⁶ · milli (m) 10⁻³ · kilo (k) 10³ · mega (M) 10⁶ · giga (G) 10⁹",
+   "note": "Electronics lives mostly in µ/m/k; mechanical and structural work lives mostly in k/M."
+  },
+  {
+   "name": "Length",
+   "body": "1 inch = 25.4 mm (exact) · 1 foot = 304.8 mm · 1 mm = 0.03937 in",
+   "note": "25.4 is worth memorizing — it's exact by definition, not a rounded approximation."
+  },
+  {
+   "name": "Force & mass",
+   "body": "1 lbf ≈ 4.448 N · 1 kgf ≈ 9.807 N · 1 N ≈ 0.2248 lbf",
+   "note": "lbf (pound-force) and lb (pound-mass) get conflated constantly in casual use — this converter and these cards mean force (N, lbf) unless stated otherwise."
+  },
+  {
+   "name": "Pressure",
+   "body": "1 psi ≈ 6.895 kPa · 1 bar = 100 kPa · 1 atm ≈ 101.3 kPa",
+   "note": "Pressure is force per area, so it inherits all the usual unit confusion between force units on top of that."
+  },
+  {
+   "name": "Torque",
+   "body": "1 ft·lb ≈ 1.356 N·m · 1 in·lb ≈ 0.113 N·m",
+   "note": "Torque wrenches and bolt specs are the place this shows up most — always double-check ft·lb vs. in·lb, they're 12× apart."
+  },
+  {
+   "name": "Power",
+   "body": "1 hp ≈ 746 W · 1 W = 1 J/s",
+   "note": "Motor and engine specs are usually in hp or W depending on which side of the Atlantic they're from."
+  },
+  {
+   "name": "Wire gauge (AWG), orientation only",
+   "body": "22 AWG: signal wiring, low current. 18 AWG: ~5–10 A hookup wire. 14 AWG: common US household circuit wire, ~15 A. 10 AWG: ~30 A.",
+   "note": "Smaller number = thicker wire = more current capacity. These are rough orientation values, not a design standard — real ampacity depends on insulation, bundling, and length; use the actual electrical code tables for anything that matters."
+  },
+  {
+   "name": "Common metric fastener sizes",
+   "body": "M3, M4, M5, M6, M8 are the sizes you'll meet constantly in electronics enclosures and 3D-printed parts (M3) up to light structural work (M6–M8).",
+   "note": "The number is the nominal thread diameter in mm — M3 is roughly a 3 mm screw, not a size you look up from a chart."
+  },
+  {
+   "name": "Greek letters used constantly in this lab",
+   "body": "σ (sigma, stress) · ε (epsilon, strain) · τ (tau, torque or time constant) · Δ (delta, change in) · Ω (omega, ohms) · µ (mu, micro)",
+   "note": "τ does double duty — torque in Mechanical, RC time constant in Electronics. Context disambiguates it, not the symbol itself."
+  }
+ ]
+}

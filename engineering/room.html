@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering Room</title>
+  <meta name="description" content="A room inside the Engineering Lab.">
+  <link rel="stylesheet" href="../_shared/hub-nav.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/room.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="ws-hub-nav" aria-label="Workspace navigation">
+    <a class="ws-hub-home" href="./">← Engineering Lab</a>
+    <a class="ws-hub-home" href="../">Hub</a>
+  </nav>
+
+  <!-- aria-labelledby is set to the room's own heading once it renders. -->
+  <main class="page" id="main" tabindex="-1"></main>
+
+  <noscript>
+    <p class="notfound" style="max-width:1100px;margin:0 auto;padding:2.6rem 1.6rem;">
+      The Engineering Lab rooms are rendered in the browser and need JavaScript enabled.
+      <a href="./">← Back to the Engineering Lab</a>
+    </p>
+  </noscript>
+
+  <script type="module" src="js/room.js"></script>
+  <script type="module" src="js/dock.js"></script>
+</body>
+</html>

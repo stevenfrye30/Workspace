@@ -1,0 +1,108 @@
+{
+ "_schema": "Room content. The renderer's trust boundary, enforced in room.js:",
+ "_plain": "PLAIN TEXT, escaped on render: cards[].name",
+ "_raw": "RAW AUTHORED HTML, injected as-is: cards[].body, cards[].note, examples[].q, examples[].steps[], examples[].ans",
+ "_rule": "Anything moved between those two lists changes what the browser does with it. Plain fields must never contain markup; raw fields are trusted and must never hold anything a reader typed.",
+ "cards": [
+  {
+   "name": "Ohm's Law",
+   "body": "V = I × R",
+   "note": "Volts = Amps × Ohms. Any two give you the third. The single most-used equation in electronics."
+  },
+  {
+   "name": "Power",
+   "body": "P = V × I = I²R = V²/R",
+   "note": "Watts. This is what tells you whether a resistor or wire will overheat — always check power, not just voltage and current."
+  },
+  {
+   "name": "Resistors in series",
+   "body": "R<sub>eq</sub> = R₁ + R₂ + R₃ + …",
+   "note": "Same current flows through each; voltage splits between them."
+  },
+  {
+   "name": "Resistors in parallel",
+   "body": "1/R<sub>eq</sub> = 1/R₁ + 1/R₂ + 1/R₃ + …",
+   "note": "Same voltage across each; current splits between them. Two equal resistors in parallel always halve."
+  },
+  {
+   "name": "Voltage divider",
+   "body": "V<sub>out</sub> = V<sub>in</sub> × R₂ / (R₁ + R₂)",
+   "note": "R₁ is the resistor between V<sub>in</sub> and the output node; R₂ is between the output node and ground. A sensor that outputs a resistance (thermistor, photoresistor) is almost always read through one of these."
+  },
+  {
+   "name": "Kirchhoff's laws",
+   "body": "<b>KCL</b>: current into a node = current out. <b>KVL</b>: voltage around any closed loop sums to zero.",
+   "note": "Every circuit obeys both, at every instant — they're how you check a circuit analysis, not just solve one."
+  },
+  {
+   "name": "Capacitors",
+   "body": "Q = C × V",
+   "note": "Coulombs = Farads × Volts. A capacitor stores charge and resists a <i>change</i> in voltage — the opposite of a resistor, which just resists current."
+  },
+  {
+   "name": "RC time constant",
+   "body": "τ = R × C",
+   "note": "Time (seconds) for a charging/discharging RC circuit to cover ~63% of the remaining distance to its final value. After 5τ it's considered settled (&gt;99%)."
+  },
+  {
+   "name": "4-band resistor color code",
+   "body": "Band 1–2: significant digits. Band 3: multiplier (×10<sup>n</sup>). Band 4: tolerance.",
+   "note": "Black 0, Brown 1, Red 2, Orange 3, Yellow 4, Green 5, Blue 6, Violet 7, Gray 8, White 9. Gold tolerance ±5%, Silver ±10%. Example: Yellow-Violet-Red-Gold = 47 × 100 = 4700 Ω ±5%."
+  },
+  {
+   "name": "AC vs. DC",
+   "body": "DC: current flows one direction, constant or slowly varying (batteries, USB, most hobby electronics). AC: current reverses direction periodically (mains power, 60 Hz in the US).",
+   "note": "Everything else in this room assumes DC. Mains AC is the domain this app explicitly stays out of — see the Safety room."
+  },
+  {
+   "name": "Breadboard layout",
+   "body": "The two outer rail pairs run the full length and carry power/ground. The center columns are short vertical groups of 5 holes, electrically connected within a group, isolated across the center gap.",
+   "note": "A component straddling the center gap uses two separate groups of holes — that's what the gap is for."
+  }
+ ],
+ "examples": [
+  {
+   "q": "A 9 V battery drives a 470 Ω resistor. Find the current.",
+   "steps": [
+    "I = V / R = 9 / 470"
+   ],
+   "ans": "≈ <b>19.1 mA</b>"
+  },
+  {
+   "q": "Is a ¼ W resistor safe to use at 9 V across 470 Ω?",
+   "steps": [
+    "P = V² / R = 9² / 470 = 81 / 470"
+   ],
+   "ans": "≈ <b>0.17 W</b> — under the ¼ W (0.25 W) rating, so yes, with some margin"
+  },
+  {
+   "q": "Req for 220 Ω and 330 Ω in series",
+   "steps": [
+    "R_eq = 220 + 330"
+   ],
+   "ans": "<b>550 Ω</b>"
+  },
+  {
+   "q": "Req for 220 Ω and 330 Ω in parallel",
+   "steps": [
+    "1/R_eq = 1/220 + 1/330 = 0.00455 + 0.00303",
+    "1/R_eq = 0.00758"
+   ],
+   "ans": "≈ <b>132 Ω</b>"
+  },
+  {
+   "q": "Voltage divider: Vin = 5 V, R1 = 10 kΩ, R2 = 10 kΩ. Find Vout.",
+   "steps": [
+    "Vout = 5 × 10k / (10k + 10k) = 5 × 0.5"
+   ],
+   "ans": "<b>2.5 V</b> — equal resistors always split the input in half"
+  },
+  {
+   "q": "RC time constant for R = 10 kΩ, C = 100 µF",
+   "steps": [
+    "τ = R × C = 10,000 × 0.0001"
+   ],
+   "ans": "<b>1 second</b>"
+  }
+ ]
+}

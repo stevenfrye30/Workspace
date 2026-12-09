@@ -1,0 +1,76 @@
+{
+ "_schema": "Room content. See electronics.json for the trust-boundary note.",
+ "cards": [
+  {
+   "name": "FDM printing, in one line",
+   "body": "Molten plastic filament is extruded through a nozzle and deposited one layer at a time, from the bottom up.",
+   "note": "FDM = Fused Deposition Modeling, the kind of printer most hobbyists own. Resin (SLA) printing is a different process entirely, not covered here."
+  },
+  {
+   "name": "Layer height",
+   "body": "Shorter layers → finer detail, slower print. Taller layers → faster, coarser, visible stair-stepping on curves.",
+   "note": "0.2 mm is the common default for most 0.4 mm nozzles — a reasonable balance to start from."
+  },
+  {
+   "name": "Infill",
+   "body": "The percentage and pattern of internal lattice filling an otherwise-solid shape.",
+   "note": "15–20% is a common default for non-structural parts. More infill adds strength, weight, material cost, and print time — all together, not independently."
+  },
+  {
+   "name": "Wall count (shells)",
+   "body": "The number of solid perimeter loops around the outside of each layer, before infill starts.",
+   "note": "For a part that needs to hold a screw or take real load, more walls (3–4+) usually matter more than raising infill percentage."
+  },
+  {
+   "name": "Print temperatures by material",
+   "body": "<b>PLA</b>: nozzle ~190–220°C, bed ~50–60°C. <b>PETG</b>: nozzle ~230–250°C, bed ~70–80°C. <b>ABS</b>: nozzle ~230–250°C, bed ~90–110°C, enclosure strongly recommended.",
+   "note": "Always check the specific filament's own spec — these vary by brand and this is a starting point, not a universal setting."
+  },
+  {
+   "name": "Common print failures",
+   "body": "<b>Warping</b>: corners lift off the bed — needs better adhesion or an enclosure. <b>Stringing</b>: thin wisps between parts — usually retraction or temperature. <b>Layer separation</b>: too cold, or too fast. <b>Elephant's foot</b>: first layer squished too flat.",
+   "note": "Almost every print problem traces back to temperature, speed, or first-layer adhesion — check those three before anything else."
+  },
+  {
+   "name": "Support structures",
+   "body": "A rule of thumb: an overhang steeper than about 45° from vertical generally needs support material underneath it.",
+   "note": "Supports cost print time and need to be removed afterward — redesigning a part to avoid steep overhangs is often better than supporting them."
+  },
+  {
+   "name": "CAD approaches",
+   "body": "<b>Direct/parametric modeling</b> (Fusion 360, SolidWorks): you draw and drag shapes, dimensions drive the model. <b>Code-based CAD</b> (OpenSCAD): the model is a script — the same object is generated identically every time it's run, and parameters are variables you change in text.",
+   "note": "OpenSCAD is already installed and in use — see <code>Documents/3D printing/*.scad</code>."
+  },
+  {
+   "name": "File formats",
+   "body": "<b>STL</b>: just the mesh (triangles) — the shape only. <b>3MF</b>: mesh plus metadata — colors, supports, even multiple objects and their slicer settings.",
+   "note": "A slicer reads either; 3MF is the newer, richer format and is what most current slicers save by default."
+  }
+ ],
+ "examples": [
+  {
+   "q": "A print has good first layers but the top corners curl up. What's the likely cause and fix?",
+   "steps": [
+    "Corners lifting after they've printed = warping, usually from uneven cooling",
+    "ABS and PETG are more prone to this than PLA"
+   ],
+   "ans": "Improve bed adhesion (brim, glue, clean bed) and/or reduce drafts — an <b>enclosure</b> helps most for ABS"
+  },
+  {
+   "q": "A part needs to hold a self-tapping screw securely. Infill or walls?",
+   "steps": [
+    "A screw bites into whatever solid material is actually at that location",
+    "Infill is often sparse and won't reliably catch threads on its own"
+   ],
+   "ans": "Increase <b>wall count</b> (and consider local infill near the screw boss), not just overall infill percentage"
+  },
+  {
+   "q": "A design has a 60° overhang (steeper than vertical-from-horizontal by 60°, i.e. closer to horizontal). Support needed?",
+   "steps": [
+    "Rule of thumb threshold is roughly 45° from vertical",
+    "60° from vertical is well past that threshold, closer to flat"
+   ],
+   "ans": "Yes — <b>likely needs support</b>, or redesign the part to reduce the overhang angle"
+  }
+ ]
+}

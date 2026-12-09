@@ -1,0 +1,50 @@
+{
+ "_schema": "Room content. See electronics.json for the trust-boundary note. No examples in this room by design — it's meant to be read.",
+ "cards": [
+  {
+   "name": "Mains / high voltage",
+   "body": "Treat anything above roughly 50 V — and certainly anything plugged into a wall outlet — as genuinely dangerous. Never work on a circuit while it's connected to mains power.",
+   "note": "This app's electronics content is scoped to low-voltage battery/USB circuits specifically because mains wiring has a much higher, much less forgiving bar — if that's the job, it usually belongs with a licensed electrician."
+  },
+  {
+   "name": "Capacitor discharge",
+   "body": "A large or high-voltage capacitor can hold a painful or dangerous charge long after its circuit is powered off.",
+   "note": "Verify a capacitor is discharged (or wait, or discharge it through an appropriate resistor) before touching its leads — especially in anything that used to carry mains voltage, like an old power supply."
+  },
+  {
+   "name": "Batteries",
+   "body": "Never short-circuit a battery's terminals — even a small one can get hot fast. Lithium cells are also sensitive to physical damage, puncture, and incorrect charging.",
+   "note": "A damaged or swelling lithium battery is a fire risk — stop using it and dispose of it properly, don't keep charging it."
+  },
+  {
+   "name": "Electrostatic discharge (ESD)",
+   "body": "Static electricity you can't even feel can silently kill a microcontroller, memory chip, or sensor.",
+   "note": "Touch a grounded metal object before handling bare boards, and handle them by the edges rather than the chips themselves."
+  },
+  {
+   "name": "Soldering",
+   "body": "A soldering iron tip runs around 300–370°C — well above a burn threshold, and it looks the same whether it's on or just turned off.",
+   "note": "Use a stand, never set it down loose, and ventilate flux fumes — don't lean over them while soldering."
+  },
+  {
+   "name": "3D printer heat",
+   "body": "The nozzle (~200–250°C+) and heated bed stay hot well after a print finishes, and a just-printed part can still burn you even though it looks cool.",
+   "note": "Materials like ABS release fumes worth ventilating a room for. An unattended printer is also a fire-risk source — don't run long prints somewhere you can't notice a problem."
+  },
+  {
+   "name": "Rotating and power tools",
+   "body": "Drill presses, rotary tools, and anything with a spinning bit or blade can catch loose clothing, hair, gloves, or jewelry.",
+   "note": "Eye protection every time, workpiece secured (not hand-held against a spinning bit), and unplug or disable the tool before changing a bit or blade."
+  },
+  {
+   "name": "General workshop PPE",
+   "body": "Safety glasses by default for cutting, drilling, grinding, or printing. Closed-toe shoes. Know where the fire extinguisher and first-aid kit are before you need them.",
+   "note": "The cheapest safety equipment is the kind you already have on before something goes wrong."
+  },
+  {
+   "name": "When to call a professional",
+   "body": "Mains electrical wiring, gas-fueled equipment, and structural work (anything a failure could make someone fall or something collapse) are the three clearest cases where a licensed professional is the right call, not a DIY attempt.",
+   "note": "This isn't a reflection on skill — it's that the failure modes in those three categories are the ones most likely to seriously hurt someone, including people other than you."
+  }
+ ]
+}

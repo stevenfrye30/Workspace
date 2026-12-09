@@ -5186,6 +5186,27 @@ const DOORS = [
   // in the foot, so it doesn't need a door here too.
   { ic: '🗺️', name: 'Atlas',           url: 'https://stevenfrye30.github.io/Atlas/' },
   { ic: '🏛️', name: 'Digital Archive', url: 'https://stevenfrye30.github.io/Digital-Archive/' },
+  // Added 2026-12-09 — the rest of the Launchpad audit (SOURCE_MAP.md §2d,
+  // Mirror/REGISTRY.md): public, already-live workspace-hub worlds and
+  // sibling repos that had no door yet. Ordered in loose theme clusters
+  // (explore/learn, world/culture, work) per ChatGPT's grouping idea, but
+  // without adding section dividers to renderLaunch() — that's a UI
+  // decision for later, not bundled into this pass.
+  { ic: '🔬', name: 'Science Lab',       url: '../science/' },
+  { ic: '🛠',  name: 'Engineering Lab',   url: '../engineering/' },
+  { ic: '📐', name: 'Math & Grapher',    url: '../math/' },
+  { ic: '🔤', name: 'Phonos',            url: '../language/' },
+  { ic: '🌌', name: 'Cosmos',            url: '../cosmos/' },
+  { ic: '🌍', name: 'Earth',             url: '../earth/' },
+  { ic: '🧫', name: 'Food Tracer',       url: 'https://stevenfrye30.github.io/food-tracer/' },
+  { ic: '🦉', name: 'Philosophy',        url: '../philosophy/' },
+  { ic: '🏺', name: 'Pantheons',         url: '../gods/' },
+  { ic: '🖼️', name: 'Images',            url: '../images/' },
+  { ic: '🏳️', name: 'Flags & Countries', url: '../flags/' },
+  { ic: '🔊', name: 'Sound Map',         url: '../sound-map/' },
+  { ic: '💼', name: 'Business',          url: '../business/' },
+  { ic: '📏', name: 'Calibration Tracker', url: 'https://peaceful-dodol-50d560.netlify.app' },
+  { ic: '🙂', name: 'EmojiLand',         url: '../emoji-games/' },
 ];
 /** Only ever emit a link we'd be willing to click. */
 function safeUrl(raw) {

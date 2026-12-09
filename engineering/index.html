@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering Lab</title>
+  <meta name="description" content="Electrical, electronics, Arduino &amp; Raspberry Pi, mechanical, materials, CAD/3D printing, and practical projects — one dashboard.">
+  <link rel="stylesheet" href="../_shared/hub-nav.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/lab.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="ws-hub-nav" aria-label="Workspace navigation">
+    <a class="ws-hub-home" href="../">← Hub</a>
+  </nav>
+
+  <main class="page" id="main" tabindex="-1" aria-labelledby="boardTitle">
+    <h1 class="board-title" id="boardTitle">Engineering Lab</h1>
+
+    <!-- Search over every room's cards, examples and symbols. The index is
+         built on first focus, not on page load. -->
+    <div id="boardSearch"></div>
+
+    <!-- Tiles generated from js/rooms/_manifest.js. -->
+    <div class="board" id="board"></div>
+  </main>
+
+  <noscript>
+    <p class="notfound" style="max-width:1100px;margin:0 auto;padding:1.5rem;">
+      The board is built in the browser and needs JavaScript enabled.
+    </p>
+  </noscript>
+
+  <script type="module" src="js/board.js"></script>
+  <script type="module" src="js/dock.js"></script>
+</body>
+</html>

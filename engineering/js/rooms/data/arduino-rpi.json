@@ -1,0 +1,71 @@
+{
+ "_schema": "Room content. See electronics.json for the trust-boundary note.",
+ "cards": [
+  {
+   "name": "Microcontroller vs. single-board computer",
+   "body": "<b>Arduino</b> (microcontroller): runs one program, no operating system, boots instantly, pins tolerate 5 V. <b>Raspberry Pi</b> (SBC): boots Linux, multitasks, far more capable — but GPIO pins are 3.3 V only.",
+   "note": "Pick the Arduino when you just need to read sensors and drive outputs in a tight loop. Pick the Pi when you need networking, a display, or to run real software alongside the hardware control."
+  },
+  {
+   "name": "Digital I/O",
+   "body": "A pin is configured as INPUT or OUTPUT, then read (HIGH/LOW) or written (HIGH/LOW).",
+   "note": "On a 5 V board HIGH ≈ 5 V; on a 3.3 V board HIGH ≈ 3.3 V. Never assume one board's HIGH is safe to feed into the other's pin."
+  },
+  {
+   "name": "Pull-up / pull-down resistors",
+   "body": "A button or switch alone leaves a pin floating (undefined) when open. A pull-up resistor (to the supply) or pull-down (to ground) gives it a defined rest state.",
+   "note": "Most microcontrollers have an internal pull-up you can enable in software — no external resistor needed for a simple button."
+  },
+  {
+   "name": "PWM (pulse-width modulation)",
+   "body": "A digital pin switched on and off fast enough that its average voltage looks analog. 50% duty cycle ≈ half the supply voltage, on average.",
+   "note": "Used to dim an LED, set a motor's effective speed, and — at a specific pulse width rather than duty cycle — to position a servo."
+  },
+  {
+   "name": "Analog input (ADC)",
+   "body": "Converts a continuous voltage to a number. Arduino Uno: 10-bit (0–1023) across 0–5 V.",
+   "note": "A bare Raspberry Pi has no analog input pins at all — it needs an external ADC chip (often over SPI or I2C) to read anything analog."
+  },
+  {
+   "name": "I2C, SPI, UART",
+   "body": "Three common ways boards and sensor chips talk. <b>I2C</b>: 2 wires, multiple devices by address. <b>SPI</b>: 4 wires, fast, one device per chip-select line. <b>UART</b>: 2 wires, simple point-to-point serial.",
+   "note": "A sensor's datasheet tells you which it uses — check before wiring."
+  },
+  {
+   "name": "Why you can't drive a motor from a GPIO pin",
+   "body": "A microcontroller pin typically supplies only tens of milliamps. A small DC motor can draw an amp or more at startup.",
+   "note": "A motor driver (H-bridge) or relay sits between the pin and the motor — the pin switches the driver, the driver switches the motor's own power supply."
+  },
+  {
+   "name": "Power budgeting",
+   "body": "A USB port typically supplies 500 mA–3 A at 5 V. Add up every component's current draw before assuming the board's own USB or battery can supply it.",
+   "note": "Servos and motors are almost always the ones that need their own, separate power supply — not the board's 5 V pin."
+  }
+ ],
+ "examples": [
+  {
+   "q": "Button wired between a pin and ground, with no pull-up enabled — what happens when it's not pressed?",
+   "steps": [
+    "The pin is connected to nothing but a high-impedance switch contact",
+    "Its voltage is undefined — it can read HIGH or LOW at random, or flicker"
+   ],
+   "ans": "Enable the pin's internal pull-up (or add an external one) so the resting state is defined <b>HIGH</b>, and the press pulls it <b>LOW</b>"
+  },
+  {
+   "q": "A servo needs a specific pulse width to center at 90°. Typical range?",
+   "steps": [
+    "Most hobby servos: ~1.0 ms pulse = 0°, ~1.5 ms = 90° (center), ~2.0 ms = 180°",
+    "Repeated roughly every 20 ms"
+   ],
+   "ans": "≈ <b>1.5 ms</b> pulse width for center, repeated at ~50 Hz"
+  },
+  {
+   "q": "Raspberry Pi GPIO reads a 5 V sensor output directly into a pin. Risk?",
+   "steps": [
+    "RPi GPIO is rated 3.3 V, not 5 V tolerant",
+    "5 V in can damage the pin or the whole board"
+   ],
+   "ans": "Use a <b>logic-level shifter</b> or a voltage divider sized for 5 V → 3.3 V before connecting it"
+  }
+ ]
+}

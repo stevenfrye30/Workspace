@@ -1,0 +1,81 @@
+{
+ "_schema": "Room content. See electronics.json for the trust-boundary note.",
+ "cards": [
+  {
+   "name": "Stress",
+   "body": "σ = F / A",
+   "note": "Force per unit cross-sectional area. Units: Pa (N/m²), or psi. This is what actually determines whether a part breaks — not force alone."
+  },
+  {
+   "name": "Strain",
+   "body": "ε = ΔL / L",
+   "note": "Fractional change in length — dimensionless. How much a part stretches relative to its own size."
+  },
+  {
+   "name": "Young's modulus (stiffness)",
+   "body": "E = σ / ε",
+   "note": "A material property — how much stress it takes to produce a given strain, in the elastic (non-permanent) range. Steel (~200 GPa) is roughly 100× stiffer than most 3D-printed plastics (~2–3 GPa)."
+  },
+  {
+   "name": "Torque",
+   "body": "τ = F × d",
+   "note": "Force times the perpendicular distance from the pivot (the lever arm). Units: N·m or ft-lb. This is what a torque wrench or a bolt spec is measuring."
+  },
+  {
+   "name": "Factor of safety",
+   "body": "FoS = (material's failure stress) / (actual expected stress)",
+   "note": "A FoS of 1 means it fails right at the expected load — no margin. Hobby/non-critical parts are commonly designed for 2–4×; anything safety-critical or structural goes well beyond that and belongs with an engineer, not a rule of thumb."
+  },
+  {
+   "name": "Gear ratio",
+   "body": "output speed = input speed / ratio; output torque = input torque × ratio",
+   "note": "Gearing down trades speed for torque — it can't give you more of both. A 4:1 reduction gearbox: ¼ the output speed, ~4× the output torque (minus friction losses)."
+  },
+  {
+   "name": "Beam deflection (qualitative)",
+   "body": "Deflection grows roughly with length³ and shrinks roughly with thickness³.",
+   "note": "Doubling an unsupported span's length can increase its sag roughly eightfold; doubling its thickness can cut sag roughly eightfold the other way. Exact numbers need the real beam equations and the material's modulus — this is the intuition, not the calculation."
+  },
+  {
+   "name": "Common fasteners",
+   "body": "Thread pitch (coarse vs. fine), bolt grade (strength class), and the torque spec that goes with both.",
+   "note": "A torque spec exists because over-tightening can yield or snap a bolt, and under-tightening can let a joint work loose — both are real failure modes, not just inconvenience."
+  },
+  {
+   "name": "Material comparison (qualitative)",
+   "body": "<b>Steel</b>: strong, heavy, cheap, needs machining or welding. <b>Aluminum</b>: ~⅓ steel's density, good strength-to-weight, easy to machine. <b>PLA</b> (3D printed): easy to print, rigid, brittle under impact. <b>PETG</b>/<b>ABS</b>: tougher than PLA, more heat-resistant, harder to print well.",
+   "note": "\"Best\" material depends entirely on the load, the environment, and whether it needs to be machined, welded, or just printed."
+  }
+ ],
+ "examples": [
+  {
+   "q": "A 10 mm × 5 mm bracket (50 mm² cross-section) carries 1000 N. Find the stress.",
+   "steps": [
+    "σ = F / A = 1000 N / 50 mm² = 1000 / (50 × 10⁻⁶ m²)"
+   ],
+   "ans": "<b>20 MPa</b>"
+  },
+  {
+   "q": "A wrench applies 50 N at 0.2 m from a bolt's center. Find the torque.",
+   "steps": [
+    "τ = F × d = 50 × 0.2"
+   ],
+   "ans": "<b>10 N·m</b>"
+  },
+  {
+   "q": "A material fails at 60 MPa; a part sees 20 MPa in use. Find the factor of safety.",
+   "steps": [
+    "FoS = 60 / 20"
+   ],
+   "ans": "<b>3.0</b>"
+  },
+  {
+   "q": "A 4:1 gearbox is driven at 1000 RPM with 2 N·m input torque. Find the output.",
+   "steps": [
+    "Output speed = 1000 / 4",
+    "Output torque = 2 × 4 (minus friction losses, ignored here)"
+   ],
+   "ans": "<b>250 RPM</b> at roughly <b>8 N·m</b>"
+  }
+ ]
+}
