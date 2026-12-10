@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:26:09+00:00",
+ "generated_at": "2026-12-10T01:33:17+00:00",
  "horizon_days": 60,
  "orgs": {
   "uwm-philosophy": {
@@ -11,39 +11,39 @@
    "error": "OSError: every department failed: arts: RemoteDisconnected, planetarium: RemoteDisconnected, libraries: RemoteDisconnected, stude"
   },
   "boswell": {
-   "status": "stale",
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "count": 11,
-   "as_of": "2026-12-07"
+   "status": "ok",
+   "count": 10,
+   "raw": 23,
+   "as_of": "2026-12-09"
   },
   "urban-ecology-center": {
    "status": "ok",
    "count": 16,
    "raw": 16,
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "mpl": {
    "status": "ok",
-   "count": 38,
-   "raw": 38,
-   "as_of": "2026-12-08"
+   "count": 36,
+   "raw": 36,
+   "as_of": "2026-12-09"
   },
   "milwaukee-film": {
    "status": "ok",
    "posts": 3,
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "mam": {
    "status": "ok",
    "count": 80,
-   "raw": 102,
-   "as_of": "2026-12-08"
+   "raw": 104,
+   "as_of": "2026-12-09"
   },
   "woodland-pattern": {
    "status": "ok",
    "count": 3,
    "raw": 3,
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "turners": {
    "status": "link"
@@ -52,7 +52,7 @@
    "status": "ok",
    "count": 21,
    "raw": 21,
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "historic-milwaukee": {
    "status": "link"
@@ -60,42 +60,42 @@
   "makerspace": {
    "status": "ok",
    "posts": 2,
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "radio-milwaukee": {
    "status": "ok",
-   "count": 29,
-   "raw": 32,
-   "as_of": "2026-12-08"
+   "count": 28,
+   "raw": 31,
+   "as_of": "2026-12-09"
   },
   "urban-milwaukee-calendar": {
    "status": "ok",
-   "count": 172,
-   "raw": 173,
-   "as_of": "2026-12-08"
+   "count": 176,
+   "raw": 177,
+   "as_of": "2026-12-09"
   },
   "marcus-center": {
    "status": "ok",
-   "count": 8,
-   "raw": 8,
-   "as_of": "2026-12-08"
+   "count": 10,
+   "raw": 10,
+   "as_of": "2026-12-09"
   },
   "admirals": {
    "status": "ok",
    "count": 3,
    "raw": 10,
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "brewers": {
    "status": "ok",
    "count": 0,
    "raw": 0,
-   "as_of": "2026-12-08"
+   "as_of": "2026-12-09"
   },
   "eventbrite": {
    "status": "stale",
    "error": "OSError: every Eventbrite page failed: https://www.eventbrite.com/d/wi--milwaukee/events/: HTTPError, https://www.eventbrite.com/",
-   "count": 124,
+   "count": 117,
    "as_of": "2026-12-06"
   },
   "pabst-theater-group": {
@@ -104,9 +104,9 @@
   },
   "visit-milwaukee": {
    "status": "ok",
-   "count": 727,
-   "raw": 733,
-   "as_of": "2026-12-08"
+   "count": 734,
+   "raw": 740,
+   "as_of": "2026-12-09"
   },
   "fiserv-forum": {
    "status": "error",
@@ -114,388 +114,6 @@
   }
  },
  "events": [
-  {
-   "title": "Lee Mandelo, author of The Woods All Black, in conversation with Ben Pladek",
-   "start": "2026-12-08",
-   "end": "",
-   "all_day": true,
-   "url": "https://boswellbooks.com/event/2026-12-08/mandelo-woods-black",
-   "where": "",
-   "addr": "",
-   "zip": "",
-   "summary": "",
-   "tags": [],
-   "time_unknown": true,
-   "free": null,
-   "kind": "books",
-   "reach": "walk",
-   "via": "org",
-   "org": "boswell"
-  },
-  {
-   "title": "The Art of Community",
-   "start": "2026-12-08",
-   "end": "",
-   "all_day": true,
-   "url": "https://mpl.libnet.info/event/17574752",
-   "where": "Milwaukee Public Library Central Library",
-   "addr": "814 W Wisconsin Ave",
-   "zip": "53233",
-   "summary": "An exhibit of handcrafted items, community sourced from participants of Milwaukee Public Library's crafting programs & makerspaces.",
-   "tags": [
-    "Arts, Music, & Culture",
-    "Crafts, Games, & Play"
-   ],
-   "time_unknown": true,
-   "free": true,
-   "run_through": "2027-01-04",
-   "kind": "art",
-   "reach": "bus",
-   "via": "org",
-   "org": "mpl"
-  },
-  {
-   "title": "Milwaukee Holiday Lights Festival presented by Johnson Financial Group",
-   "start": "2026-12-08",
-   "end": "",
-   "all_day": true,
-   "url": "https://www.visitmilwaukee.org/event/milwaukee-holiday-lights-festival-presented-by-johnson-financial-group/21953/",
-   "where": "",
-   "addr": "",
-   "zip": "53202",
-   "summary": "Recurring daily",
-   "tags": [
-    "Festival",
-    "Community",
-    "Family Friendly"
-   ],
-   "time_unknown": true,
-   "free": null,
-   "kind": "community",
-   "reach": "bus",
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "Heist",
-   "start": "2026-12-08",
-   "end": "",
-   "all_day": true,
-   "url": "https://www.visitmilwaukee.org/event/heist/23027/",
-   "where": "Ellen & Joe Checota Powerhouse Theater",
-   "addr": "108 East Wells Street",
-   "zip": "53202",
-   "summary": "",
-   "tags": [
-    "Performing Arts & Theater",
-    "Arts & Culture",
-    "Family Friendly"
-   ],
-   "time_unknown": true,
-   "run_through": "2026-12-20",
-   "free": false,
-   "kind": "theater",
-   "reach": "bus",
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "Milwaukee Holiday Lights Festival",
-   "start": "2026-12-08",
-   "end": "",
-   "all_day": true,
-   "url": "https://www.visitmilwaukee.org/event/milwaukee-holiday-lights-festival/21795/",
-   "where": "Downtown Milwaukee",
-   "addr": "301 W. Wisconsin Avenue",
-   "zip": "53202",
-   "summary": "Recurring daily",
-   "tags": [
-    "Festival",
-    "Family Friendly",
-    "Free"
-   ],
-   "time_unknown": true,
-   "free": true,
-   "kind": "community",
-   "reach": "bus",
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "Computer Basics 101",
-   "start": "2026-12-08T11:00",
-   "end": "2026-12-08T12:30",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/computer-basics-101-tickets-2002570008804",
-   "where": "2776 N Doctor M.L.K. Jr Dr",
-   "addr": "2776 North Doctor Martin Luther King Junior Drive",
-   "zip": "53212",
-   "summary": "Learn foundational computer skills, internet basics, and everyday tools that make technology easier to use.",
-   "tags": [
-    "High Tech",
-    "Science & Technology"
-   ],
-   "free": null,
-   "kind": "talks",
-   "reach": "bus",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Handheld Router Basics with Rick Tell",
-   "start": "2026-12-08T11:00",
-   "end": "2026-12-08T14:00",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/handheld-router-basics-with-rick-tell-tickets-2003522500733",
-   "where": "Rockler Woodworking and Hardware - Brookfield",
-   "addr": "17300 West Bluemound Rd",
-   "zip": "53045",
-   "summary": "Handheld Router Basics with Rick Tell",
-   "tags": [
-    "DIY",
-    "Hobbies & Special Interest"
-   ],
-   "free": null,
-   "kind": "community",
-   "reach": "car",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Tech-splanation @ MPL",
-   "start": "2026-12-08T12:00",
-   "end": "2026-12-08T13:30",
-   "all_day": false,
-   "url": "https://mpl.libnet.info/event/16150405",
-   "where": "Milwaukee Public Library Central Library",
-   "addr": "814 W Wisconsin Ave",
-   "zip": "53233",
-   "summary": "Do you have a question about your smartphone, tablet, or other electronic device? Need help accessing library resources? We can help!",
-   "tags": [
-    "Computer Classes & Technology"
-   ],
-   "free": true,
-   "kind": "talks",
-   "reach": "bus",
-   "via": "org",
-   "org": "mpl"
-  },
-  {
-   "title": "Beaded and Bright Holiday Workshop",
-   "start": "2026-12-08T13:00",
-   "end": "2026-12-08T15:30",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/beaded-and-bright-holiday-workshop-tickets-1997064696266",
-   "where": "Brush and Blooms",
-   "addr": "505 North Main Street",
-   "zip": "53092",
-   "summary": "Participants will choose between creating a colorful 6-inch beaded Christmas tree or a festive 4-inch beaded ornament.",
-   "tags": [
-    "Christmas",
-    "Seasonal & Holiday"
-   ],
-   "free": null,
-   "kind": "talks",
-   "reach": "car",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Mo's 12 Days of Giving - MKE Dog Park",
-   "start": "2026-12-08T15:00",
-   "end": "2026-12-08T20:00",
-   "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/mos-12-days-of-giving-mke-dog-park/22776/",
-   "where": "Mo's Irish Pub - Milwaukee",
-   "addr": "142 W. Wisconsin Avenue",
-   "zip": "53203",
-   "summary": "",
-   "tags": [
-    "Fundraisers"
-   ],
-   "free": true,
-   "kind": "community",
-   "reach": "bus",
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "Sound Experiments",
-   "start": "2026-12-08T16:00",
-   "end": "2026-12-08T18:00",
-   "all_day": false,
-   "url": "https://mpl.libnet.info/event/17642724",
-   "where": "Milwaukee Public Library Central Library",
-   "addr": "814 W Wisconsin Ave",
-   "zip": "53233",
-   "summary": "In this class, we'll dive into how AI tools like ChatGPT and Suno can help us create lyrics and songs from the ground up.",
-   "tags": [
-    "Computer Classes & Technology",
-    "Exploring song creation with AI"
-   ],
-   "free": true,
-   "kind": "talks",
-   "reach": "bus",
-   "via": "org",
-   "org": "mpl"
-  },
-  {
-   "title": "Spark Hope Happy Hour with Moms Mental Health Initiative",
-   "start": "2026-12-08T16:30",
-   "end": "2026-12-08T18:30",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/spark-hope-happy-hour-with-moms-mental-health-initiative-registration-1998505808672",
-   "where": "Third Space Brewing",
-   "addr": "1505 West Saint Paul Avenue",
-   "zip": "53233",
-   "summary": "Join MMHI in expanding our network of people who know how important it is to support pregnant and postpartum people in our community.",
-   "tags": [
-    "Healthcare",
-    "Charity & Causes"
-   ],
-   "free": null,
-   "kind": "food",
-   "reach": "bus",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Pressed Floral Frame",
-   "start": "2026-12-08T17:00",
-   "end": "",
-   "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/pressed-floral-frame/22224/",
-   "where": "Alfa Flower & Wedding Shop",
-   "addr": "7001 W. North Avenue",
-   "zip": "53213",
-   "summary": "",
-   "tags": [
-    "Classes & Workshops"
-   ],
-   "free": false,
-   "kind": "community",
-   "reach": "car",
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "Milwaukee Speed Dating for Singles Age 46-59 ♥ Menomonee Falls WI",
-   "start": "2026-12-08T18:00",
-   "end": "2026-12-08T20:00",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/milwaukee-speed-dating-for-singles-age-46-59-menomonee-falls-wi-tickets-2002603464872",
-   "where": "Third Space innovation Brewhouse - Menomonee Falls",
-   "addr": "N71 W13040 W Appleton Ave",
-   "zip": "53051",
-   "summary": "Meet up to 12 potential matches. Join the thousands of people that have found LOVE at PRE-DATING events. Will you be our next success story?",
-   "tags": [
-    "Dating",
-    "Home & Lifestyle"
-   ],
-   "free": null,
-   "kind": "community",
-   "reach": "car",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Among Us Christmas Paint & Sip at Faklandia Brewpub",
-   "start": "2026-12-08T18:00",
-   "end": "2026-12-08T20:30",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/among-us-christmas-paint-sip-at-faklandia-brewpub-tickets-2000102913656",
-   "where": "Faklandia Brewpub",
-   "addr": "3807 South Packard Avenue",
-   "zip": "53235",
-   "summary": "Join us for this Pop-up Paint & Sip at Faklandia Brewpub!",
-   "tags": [
-    "Painting",
-    "Performing & Visual Arts"
-   ],
-   "free": null,
-   "kind": "art",
-   "reach": "car",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Big: The Musical - Sensory Friendly Performance",
-   "start": "2026-12-08T18:00",
-   "end": "",
-   "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/big%3a-the-musical-sensory-friendly-performance/20481/",
-   "where": "Skylight Music Theatre",
-   "addr": "158 N. Broadway",
-   "zip": "53202",
-   "summary": "",
-   "tags": [
-    "Performing Arts & Theater",
-    "Milwaukee Theater District"
-   ],
-   "free": false,
-   "kind": "theater",
-   "reach": "bus",
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "Chapters for Change Book club",
-   "start": "2026-12-08T18:30",
-   "end": "2026-12-08T19:30",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/chapters-for-change-book-club-tickets-1969988449483",
-   "where": "West Allis Public Library",
-   "addr": "7421 West National Avenue",
-   "zip": "53214",
-   "summary": "Social justice book club the 2nd Tuesday of the month at the West Alli Library. Please follow on Instagram for the book choice of each month",
-   "tags": [
-    "Education",
-    "Charity & Causes"
-   ],
-   "free": null,
-   "kind": "family",
-   "reach": "car",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "MKE Unplugged",
-   "start": "2026-12-08T19:00",
-   "end": "",
-   "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/mke-unplugged/20252/",
-   "where": "Shank Hall",
-   "addr": "1434 N. Farwell Avenue",
-   "zip": "",
-   "summary": "Recurring daily",
-   "tags": [
-    "LIVE Music"
-   ],
-   "free": false,
-   "kind": "music",
-   "reach": null,
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "Brett Eldredge: Glow 10 Year Anniversary Tour",
-   "start": "2026-12-08T20:00",
-   "end": "2026-12-08T22:00",
-   "all_day": false,
-   "url": "https://radiomilwaukee.org/community-calendar/event/brett-eldredge-glow-10-year-anniversary-tour-31-08-2026-13-37-33",
-   "where": "Miller High Life Theatre",
-   "addr": "",
-   "zip": "",
-   "summary": "",
-   "tags": [
-    "Milwaukee Concerts"
-   ],
-   "kind": "music",
-   "reach": "bus",
-   "free": null,
-   "via": "org",
-   "org": "radio-milwaukee"
-  },
   {
    "title": "Brenda Iijima, author of Shelter is Necessary for Existence, in conversation with Jocelyn Szczepaniak-Gillece",
    "start": "2026-12-09",
@@ -513,6 +131,28 @@
    "reach": "walk",
    "via": "org",
    "org": "boswell"
+  },
+  {
+   "title": "The Art of Community",
+   "start": "2026-12-09",
+   "end": "",
+   "all_day": true,
+   "url": "https://mpl.libnet.info/event/17574753",
+   "where": "Milwaukee Public Library Central Library",
+   "addr": "814 W Wisconsin Ave",
+   "zip": "53233",
+   "summary": "An exhibit of handcrafted items, community sourced from participants of Milwaukee Public Library's crafting programs & makerspaces.",
+   "tags": [
+    "Arts, Music, & Culture",
+    "Crafts, Games, & Play"
+   ],
+   "time_unknown": true,
+   "free": true,
+   "run_through": "2027-01-04",
+   "kind": "art",
+   "reach": "bus",
+   "via": "org",
+   "org": "mpl"
   },
   {
    "title": "Laura Jane Grace",
@@ -1501,17 +1141,16 @@
    "start": "2026-12-10T17:30",
    "end": "2026-12-10T21:30",
    "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/cheers!-wild-lights/22213/",
+   "url": "https://www.visitmilwaukee.org/event/cheers!-wild-lights/22435/",
    "where": "Milwaukee County Zoo",
    "addr": "10001 W. Bluemound Rd.",
    "zip": "53226",
    "summary": "",
    "tags": [
-    "Community",
-    "Family Friendly",
+    "Holiday",
     "Museums & Attractions"
    ],
-   "free": false,
+   "free": null,
    "kind": "outdoors",
    "reach": "car",
    "via": "source",
@@ -2510,21 +2149,22 @@
    "start": "2026-12-11T18:30",
    "end": "2026-12-11T20:00",
    "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/cocoa-%26-close-ups/22662/",
-   "where": "Milwaukee Youth Arts Center, Mozart Studio",
+   "url": "https://urbanmilwaukee.com/event/cocoa-close-ups/",
+   "where": "Milwaukee Youth Arts Center",
    "addr": "325 W. Walnut St.",
    "zip": "53212",
-   "summary": "",
+   "summary": "Cocoa & Close-Ups is a free family holiday preview at the Milwaukee Youth Arts Center, open to kids, teens and adults (ages 5 and up)",
    "tags": [
-    "Classes & Workshops",
-    "Performing Arts & Theater",
-    "Family Friendly"
+    "Kids"
    ],
-   "free": true,
-   "kind": "theater",
+   "kind": "family",
    "reach": "bus",
+   "free": true,
    "via": "source",
-   "src": "visit-milwaukee"
+   "src": "urban-milwaukee-calendar",
+   "also": [
+    "visit-milwaukee"
+   ]
   },
   {
    "title": "Milwaukee Admirals vs Rockford IceHogs",
@@ -3416,6 +3056,27 @@
    "run_through": "2026-12-13",
    "free": false,
    "kind": "food",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "Meet Santa",
+   "start": "2026-12-12T10:00",
+   "end": "2026-12-12T12:00",
+   "all_day": false,
+   "url": "https://www.visitmilwaukee.org/event/meet-santa/23005/",
+   "where": "The Cream City Real Estate Company",
+   "addr": "3474 S. Pennsylvania Ave.",
+   "zip": "53207",
+   "summary": "",
+   "tags": [
+    "Community",
+    "Family Friendly",
+    "Free"
+   ],
+   "free": true,
+   "kind": "community",
    "reach": "bus",
    "via": "source",
    "src": "visit-milwaukee"
@@ -11174,6 +10835,25 @@
    "src": "visit-milwaukee"
   },
   {
+   "title": "Music Bingo at The Landing",
+   "start": "2026-12-20T16:00",
+   "end": "2026-12-20T18:00",
+   "all_day": false,
+   "url": "https://www.visitmilwaukee.org/event/music-bingo-at-the-landing/23113/",
+   "where": "The Landing at Hoyt Park Beer Garden",
+   "addr": "1800 N. Swan Boulevard",
+   "zip": "53226",
+   "summary": "",
+   "tags": [
+    "Community"
+   ],
+   "free": null,
+   "kind": "music",
+   "reach": "car",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
    "title": "Winter WonderMaze",
    "start": "2026-12-20T16:00",
    "end": "",
@@ -18273,6 +17953,23 @@
    "src": "visit-milwaukee"
   },
   {
+   "title": "Opening Reception: Creatures Great and Small",
+   "start": "2027-01-15T17:00",
+   "end": "2027-01-15T20:00",
+   "all_day": false,
+   "url": "https://urbanmilwaukee.com/event/creatures-great-and-small-opening-reception/",
+   "where": "Tory Folliard Gallery",
+   "addr": "233 N Milwaukee St",
+   "zip": "53202",
+   "summary": "Creatures Great and Small is a group exhibition of painting and sculpture exploring the representation of animals in contemporary art.",
+   "tags": [],
+   "kind": "art",
+   "reach": "bus",
+   "free": null,
+   "via": "source",
+   "src": "urban-milwaukee-calendar"
+  },
+  {
    "title": "Ali Siddiq: The Custom Fit Tour",
    "start": "2027-01-15T19:00",
    "end": "2027-01-15T21:00",
@@ -21643,9 +21340,9 @@
   {
    "title": "2027 Wonderful World of Weddings",
    "start": "2027-01-31T10:00",
-   "end": "2027-01-31T15:00",
+   "end": "",
    "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/2027-wonderful-world-of-weddings/22511/",
+   "url": "https://www.visitmilwaukee.org/event/2027-wonderful-world-of-weddings/22557/",
    "where": "Exposition Center at the Wisconsin State Fair Park",
    "addr": "8200 W Greenfield Ave",
    "zip": "53214",
@@ -21918,6 +21615,27 @@
    "reach": null,
    "via": "source",
    "src": "visit-milwaukee"
+  },
+  {
+   "title": "SIX",
+   "start": "2027-02-02",
+   "end": "2027-02-07",
+   "all_day": false,
+   "url": "https://www.marcuscenter.org/event/six-2/",
+   "where": "Uihlein Hall",
+   "addr": "929 N Water St",
+   "zip": "53202",
+   "summary": "From Tudor Queens to Pop Icons, the SIX wives of Henry VIII take the microphone to remix five hundred years of historical heartbreak into a Euphoric Celebration of 21st century girl power! This new…",
+   "tags": [
+    "26-27 Broadway Series"
+   ],
+   "time_unknown": true,
+   "run_through": "2027-02-07",
+   "kind": "theater",
+   "reach": "bus",
+   "free": null,
+   "via": "source",
+   "src": "marcus-center"
   },
   {
    "title": "SONGS WITHOUT WORDS",
@@ -23065,6 +22783,293 @@
    "reach": "bus",
    "via": "source",
    "src": "visit-milwaukee"
+  },
+  {
+   "title": "Clue: Murder on the Menu",
+   "start": "2027-02-07",
+   "end": "",
+   "all_day": true,
+   "url": "https://www.visitmilwaukee.org/event/clue%3a-murder-on-the-menu/22611/",
+   "where": "The Fitzgerald",
+   "addr": "1119 N. Marshall Street",
+   "zip": "53202",
+   "summary": "",
+   "tags": [
+    "Nightlife"
+   ],
+   "time_unknown": true,
+   "run_through": "2027-02-13",
+   "free": null,
+   "kind": "community",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "Dear Evan Hansen",
+   "start": "2027-02-07",
+   "end": "",
+   "all_day": true,
+   "url": "https://www.visitmilwaukee.org/event/dear-evan-hansen/20484/",
+   "where": "Skylight Music Theatre",
+   "addr": "158 N. Broadway",
+   "zip": "53202",
+   "summary": "",
+   "tags": [
+    "Performing Arts & Theater",
+    "Milwaukee Theater District"
+   ],
+   "time_unknown": true,
+   "free": false,
+   "kind": "theater",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "Shemekia Copeland",
+   "start": "2027-02-07",
+   "end": "",
+   "all_day": true,
+   "url": "https://www.visitmilwaukee.org/event/shemekia-copeland/22603/",
+   "where": "Vivarium",
+   "addr": "1818 N. Farwell Avenue",
+   "zip": "53202",
+   "summary": "",
+   "tags": [
+    "LIVE Music",
+    "Milwaukee Theater District"
+   ],
+   "time_unknown": true,
+   "free": null,
+   "kind": "music",
+   "reach": "walk",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "John Proctor Is the Villain",
+   "start": "2027-02-07",
+   "end": "",
+   "all_day": true,
+   "url": "https://www.visitmilwaukee.org/event/john-proctor-is-the-villain/23033/",
+   "where": "Ellen & Joe Checota Powerhouse Theater",
+   "addr": "108 East Wells Street",
+   "zip": "53202",
+   "summary": "",
+   "tags": [
+    "Performing Arts & Theater",
+    "Arts & Culture",
+    "Milwaukee Theater District"
+   ],
+   "time_unknown": true,
+   "free": false,
+   "kind": "theater",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "John Proctor Is the Villain - Closed Captioning Performances",
+   "start": "2027-02-07",
+   "end": "",
+   "all_day": true,
+   "url": "https://www.visitmilwaukee.org/event/john-proctor-is-the-villain-closed-captioning-performances/23076/",
+   "where": "Ellen & Joe Checota Powerhouse Theater",
+   "addr": "108 East Wells Street",
+   "zip": "53202",
+   "summary": "",
+   "tags": [
+    "Performing Arts & Theater",
+    "Arts & Culture",
+    "Milwaukee Theater District"
+   ],
+   "time_unknown": true,
+   "free": false,
+   "kind": "theater",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "SONGS WITHOUT WORDS",
+   "start": "2027-02-07",
+   "end": "",
+   "all_day": true,
+   "url": "https://www.visitmilwaukee.org/event/songs-without-words/22366/",
+   "where": "Broadway Theatre Center",
+   "addr": "Broadway Theatre Center",
+   "zip": "53202",
+   "summary": "",
+   "tags": [
+    "Performing Arts & Theater",
+    "Arts & Culture",
+    "Milwaukee Theater District"
+   ],
+   "time_unknown": true,
+   "free": null,
+   "kind": "theater",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "Big Dog's \"Pop-Up\" Trading Card Show",
+   "start": "2027-02-07T10:00",
+   "end": "2027-02-07T15:00",
+   "all_day": false,
+   "url": "https://www.visitmilwaukee.org/event/big-dogs-pop-up-trading-card-show/22505/",
+   "where": "Dave and Buster's",
+   "addr": "2201 N. Mayfair Road",
+   "zip": "53226",
+   "summary": "",
+   "tags": [
+    "Fairs & Markets"
+   ],
+   "free": null,
+   "kind": "markets",
+   "reach": "car",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "Winter Market 2027",
+   "start": "2027-02-07T11:00",
+   "end": "2027-02-07T16:00",
+   "all_day": false,
+   "url": "https://www.visitmilwaukee.org/event/winter-market-2027/22076/",
+   "where": "re:Craft & Relic",
+   "addr": "6000 W. Ryan Road",
+   "zip": "53132",
+   "summary": "",
+   "tags": [
+    "Fairs & Markets",
+    "Arts & Culture"
+   ],
+   "free": true,
+   "kind": "markets",
+   "reach": "car",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "Winnie-the-Pooh: Forever Friends",
+   "start": "2027-02-07T13:00",
+   "end": "2027-02-07T13:00",
+   "all_day": false,
+   "url": "https://urbanmilwaukee.com/event/winnie-the-pooh-forever-friends-8/",
+   "where": "Marcus Performing Arts Center, Todd Wehr Theater",
+   "addr": "121 E. State St.",
+   "zip": "53202",
+   "summary": "Return to the Hundred Acre Wood in this heartwarming world premiere musical filled with friendship, imagination, and a little bit of honey.",
+   "tags": [
+    "Kids"
+   ],
+   "kind": "family",
+   "reach": "bus",
+   "free": null,
+   "via": "source",
+   "src": "urban-milwaukee-calendar"
+  },
+  {
+   "title": "Milwaukee Men's Basketball vs. Green Bay",
+   "start": "2027-02-07T14:00",
+   "end": "",
+   "all_day": false,
+   "url": "https://www.visitmilwaukee.org/event/milwaukee-mens-basketball-vs-green-bay/22538/",
+   "where": "UW-Milwaukee Panther Arena",
+   "addr": "400 W Kilbourn Ave",
+   "zip": "53203",
+   "summary": "",
+   "tags": [
+    "Spectator Sports",
+    "Family Friendly"
+   ],
+   "free": false,
+   "kind": "sports",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "Jim Brickman",
+   "start": "2027-02-07T15:00",
+   "end": "2027-02-07T15:00",
+   "all_day": false,
+   "url": "https://www.marcuscenter.org/event/jim-brickman-2/",
+   "where": "Wilson Theater at Vogel Hall",
+   "addr": "121 E State St",
+   "zip": "53202",
+   "summary": "Jim Brickman dazzles audiences with his live concert experience “Piano Sensation! & A Little Bit of Christmas.” This spectacular performance blends Brickman’s signature piano mastery with…",
+   "tags": [
+    "Black Friday"
+   ],
+   "kind": "theater",
+   "reach": "bus",
+   "free": null,
+   "via": "source",
+   "src": "marcus-center",
+   "also": [
+    "visit-milwaukee"
+   ]
+  },
+  {
+   "title": "Winnie-the-Pooh: Forever Friends",
+   "start": "2027-02-07T15:30",
+   "end": "2027-02-07T15:30",
+   "all_day": false,
+   "url": "https://urbanmilwaukee.com/event/winnie-the-pooh-forever-friends-9/",
+   "where": "Marcus Performing Arts Center, Todd Wehr Theater",
+   "addr": "121 E. State St.",
+   "zip": "53202",
+   "summary": "Return to the Hundred Acre Wood in this heartwarming world premiere musical filled with friendship, imagination, and a little bit of honey.",
+   "tags": [
+    "Kids"
+   ],
+   "kind": "family",
+   "reach": "bus",
+   "free": null,
+   "via": "source",
+   "src": "urban-milwaukee-calendar"
+  },
+  {
+   "title": "Open Jam / Open Mic night",
+   "start": "2027-02-07T18:00",
+   "end": "",
+   "all_day": false,
+   "url": "https://www.visitmilwaukee.org/event/open-jam-open-mic-night/16943/",
+   "where": "The Interchange Theater",
+   "addr": "628 N. 10th St",
+   "zip": "53233",
+   "summary": "Recurring weekly on Sunday",
+   "tags": [
+    "Comedy & Improv",
+    "Performing Arts & Theater"
+   ],
+   "free": true,
+   "kind": "comedy",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "MKE Unplugged",
+   "start": "2027-02-07T19:00",
+   "end": "",
+   "all_day": false,
+   "url": "https://www.visitmilwaukee.org/event/mke-unplugged/20252/",
+   "where": "Shank Hall",
+   "addr": "1434 N. Farwell Avenue",
+   "zip": "",
+   "summary": "Recurring daily",
+   "tags": [
+    "LIVE Music"
+   ],
+   "free": false,
+   "kind": "music",
+   "reach": null,
+   "via": "source",
+   "src": "visit-milwaukee"
   }
  ],
  "posts": [
@@ -23101,26 +23106,26 @@
  ],
  "counts": {
   "kinds": {
-   "music": 198,
-   "theater": 225,
-   "comedy": 43,
+   "music": 199,
+   "theater": 228,
+   "comedy": 44,
    "film": 1,
    "art": 101,
-   "talks": 83,
-   "books": 20,
-   "markets": 7,
+   "talks": 79,
+   "books": 19,
+   "markets": 9,
    "outdoors": 53,
-   "food": 165,
-   "sports": 56,
-   "family": 41,
-   "community": 126
+   "food": 164,
+   "sports": 57,
+   "family": 43,
+   "community": 122
   },
   "reach": {
    "walk": 100,
-   "bus": 703,
-   "car": 250,
+   "bus": 706,
+   "car": 247,
    "unknown": 63
   },
-  "free": 207
+  "free": 206
  }
 }
