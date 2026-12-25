@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:47:05+00:00",
+ "generated_at": "2026-12-25T17:44:54+00:00",
  "horizon_days": 60,
  "orgs": {
   "uwm-philosophy": {
@@ -12,47 +12,47 @@
   },
   "boswell": {
    "status": "ok",
-   "count": 12,
+   "count": 13,
    "raw": 24,
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-25"
   },
   "urban-ecology-center": {
    "status": "ok",
    "count": 11,
    "raw": 11,
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-25"
   },
   "mpl": {
    "status": "ok",
-   "count": 47,
-   "raw": 47,
-   "as_of": "2026-12-24"
+   "count": 48,
+   "raw": 48,
+   "as_of": "2026-12-25"
   },
   "milwaukee-film": {
    "status": "ok",
    "posts": 3,
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-25"
   },
   "mam": {
    "status": "ok",
    "count": 80,
-   "raw": 100,
-   "as_of": "2026-12-24"
+   "raw": 97,
+   "as_of": "2026-12-25"
   },
   "woodland-pattern": {
    "status": "ok",
    "count": 1,
    "raw": 1,
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-25"
   },
   "turners": {
    "status": "link"
   },
   "domes": {
    "status": "ok",
-   "count": 20,
-   "raw": 20,
-   "as_of": "2026-12-24"
+   "count": 19,
+   "raw": 19,
+   "as_of": "2026-12-25"
   },
   "historic-milwaukee": {
    "status": "link"
@@ -60,42 +60,42 @@
   "makerspace": {
    "status": "ok",
    "posts": 2,
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-25"
   },
   "radio-milwaukee": {
    "status": "ok",
-   "count": 37,
-   "raw": 37,
-   "as_of": "2026-12-24"
+   "count": 35,
+   "raw": 35,
+   "as_of": "2026-12-25"
   },
   "urban-milwaukee-calendar": {
    "status": "ok",
-   "count": 108,
-   "raw": 108,
-   "as_of": "2026-12-24"
+   "count": 105,
+   "raw": 105,
+   "as_of": "2026-12-25"
   },
   "marcus-center": {
    "status": "ok",
    "count": 11,
    "raw": 11,
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-25"
   },
   "admirals": {
    "status": "ok",
    "count": 2,
    "raw": 10,
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-25"
   },
   "brewers": {
    "status": "ok",
    "count": 3,
    "raw": 3,
-   "as_of": "2026-12-24"
+   "as_of": "2026-12-25"
   },
   "eventbrite": {
-   "status": "ok",
-   "count": 148,
-   "raw": 174,
+   "status": "stale",
+   "error": "OSError: every Eventbrite page failed: https://www.eventbrite.com/d/wi--milwaukee/events/: HTTPError, https://www.eventbrite.com/",
+   "count": 135,
    "as_of": "2026-12-24"
   },
   "pabst-theater-group": {
@@ -104,9 +104,9 @@
   },
   "visit-milwaukee": {
    "status": "ok",
-   "count": 525,
-   "raw": 529,
-   "as_of": "2026-12-24"
+   "count": 521,
+   "raw": 525,
+   "as_of": "2026-12-25"
   },
   "fiserv-forum": {
    "status": "error",
@@ -114,482 +114,6 @@
   }
  },
  "events": [
-  {
-   "title": "Milwaukee Holiday Lights Festival presented by Johnson Financial Group",
-   "start": "2026-12-24",
-   "end": "",
-   "all_day": true,
-   "url": "https://www.visitmilwaukee.org/event/milwaukee-holiday-lights-festival-presented-by-johnson-financial-group/21953/",
-   "where": "",
-   "addr": "",
-   "zip": "53202",
-   "summary": "Recurring daily",
-   "tags": [
-    "Festival",
-    "Community",
-    "Family Friendly"
-   ],
-   "time_unknown": true,
-   "free": null,
-   "kind": "community",
-   "reach": "bus",
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "FrostFest – Wisconsin's Winter Festival",
-   "start": "2026-12-24",
-   "end": "",
-   "all_day": true,
-   "url": "https://www.visitmilwaukee.org/event/frostfest-%26%238211%3b-wisconsins-winter-festival/22966/",
-   "where": "Franklin Field",
-   "addr": "7035 S. Ballpark Drive",
-   "zip": "53132",
-   "summary": "",
-   "tags": [
-    "Festival",
-    "Food & Drink",
-    "LIVE Music"
-   ],
-   "time_unknown": true,
-   "run_through": "2026-12-27",
-   "free": true,
-   "kind": "food",
-   "reach": "car",
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "Milwaukee Ballet's 'The Nutcracker: Drosselmeyer's Imaginarium'",
-   "start": "2026-12-24",
-   "end": "",
-   "all_day": true,
-   "url": "https://www.visitmilwaukee.org/event/milwaukee-ballets-the-nutcracker%3a-drosselmeyers-imaginarium/22321/",
-   "where": "Marcus Performing Arts Center",
-   "addr": "929 N Water Street",
-   "zip": "53202",
-   "summary": "",
-   "tags": [
-    "Performing Arts & Theater",
-    "Milwaukee Theater District"
-   ],
-   "time_unknown": true,
-   "run_through": "2026-12-26",
-   "free": null,
-   "kind": "theater",
-   "reach": "bus",
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "Milwaukee Holiday Lights Festival",
-   "start": "2026-12-24",
-   "end": "",
-   "all_day": true,
-   "url": "https://www.visitmilwaukee.org/event/milwaukee-holiday-lights-festival/21795/",
-   "where": "Downtown Milwaukee",
-   "addr": "301 W. Wisconsin Avenue",
-   "zip": "53202",
-   "summary": "Recurring daily",
-   "tags": [
-    "Festival",
-    "Family Friendly",
-    "Free"
-   ],
-   "time_unknown": true,
-   "free": true,
-   "kind": "community",
-   "reach": "bus",
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "Christmas Hours",
-   "start": "2026-12-24T09:00",
-   "end": "2026-12-25T17:00",
-   "all_day": false,
-   "url": "https://milwaukeedomes.org/event/christmas-hours/",
-   "where": "Mitchell Park Domes",
-   "addr": "",
-   "zip": "",
-   "summary": "Christmas Eve: Thurs., Dec. 24 · open 9 AM–2 PM. Christmas Day: Fri., Dec. 25 · closed.",
-   "tags": [
-    "Holiday",
-    "Show Dome Theme"
-   ],
-   "kind": "outdoors",
-   "reach": "car",
-   "free": null,
-   "via": "org",
-   "org": "domes"
-  },
-  {
-   "title": "Festive Holiday Marketplace",
-   "start": "2026-12-24T10:00",
-   "end": "2026-12-24T15:00",
-   "all_day": false,
-   "url": "https://mam.org/events/event/festive-holiday-marketplace/2026-12-24/",
-   "where": "Milwaukee Art Museum",
-   "addr": "700 N. Art Museum Drive",
-   "zip": "53202",
-   "summary": "From festive seasonal drinks and treats to an expanded retail experience filled with unique gifts, there are even more reasons to make the Museum part of your holiday plans.",
-   "tags": [
-    "Free for Members",
-    "Free to the Public",
-    "Free with Admission"
-   ],
-   "kind": "art",
-   "reach": "bus",
-   "free": null,
-   "via": "org",
-   "org": "mam"
-  },
-  {
-   "title": "ArtPack Station: Kinetic Quadracci Pavilion Kit",
-   "start": "2026-12-24T10:00",
-   "end": "2026-12-24T15:00",
-   "all_day": false,
-   "url": "https://mam.org/events/event/artpack-station-kinetic/2026-12-24/",
-   "where": "Milwaukee Art Museum",
-   "addr": "700 N. Art Museum Drive",
-   "zip": "53202",
-   "summary": "Build your own paper model with moving wings.",
-   "tags": [
-    "Free for Members",
-    "Free with Admission",
-    "In-Person"
-   ],
-   "kind": "art",
-   "reach": "bus",
-   "free": null,
-   "via": "org",
-   "org": "mam"
-  },
-  {
-   "title": "Special Museum Hours",
-   "start": "2026-12-24T10:00",
-   "end": "2026-12-24T15:00",
-   "all_day": false,
-   "url": "https://mam.org/events/event/special-hours-christmas-eve/",
-   "where": "Milwaukee Art Museum",
-   "addr": "700 N. Art Museum Drive",
-   "zip": "53202",
-   "summary": "The Museum will be open until 3 p.m. on Christmas Eve.",
-   "tags": [
-    "Announcements"
-   ],
-   "kind": "art",
-   "reach": "bus",
-   "free": null,
-   "via": "org",
-   "org": "mam"
-  },
-  {
-   "title": "Wacky Wauwatosa Scavenger Hunt",
-   "start": "2026-12-24T11:00",
-   "end": "2026-12-24T13:00",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/wacky-wauwatosa-scavenger-hunt-tickets-2000773381042",
-   "where": "Vendetta Coffee Bar",
-   "addr": "7613 West State Street",
-   "zip": "53213",
-   "summary": "Solve clues, tackle wacky tasks, and explore your city’s uncovered gems to create a fun, unique experience for your team bonding event.",
-   "tags": [
-    "City/Town",
-    "Community & Culture"
-   ],
-   "free": null,
-   "kind": "food",
-   "reach": "car",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Magical Milwaukee Scavenger Hunt",
-   "start": "2026-12-24T11:00",
-   "end": "2026-12-24T13:00",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/magical-milwaukee-scavenger-hunt-tickets-1994458946398",
-   "where": "Fiddleheads Coffee BMO Tower",
-   "addr": "790 North Water Street",
-   "zip": "53202",
-   "summary": "Magical Milwaukee Scavenger Hunt",
-   "tags": [
-    "Other",
-    "Hobbies & Special Interest"
-   ],
-   "free": null,
-   "kind": "food",
-   "reach": "bus",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Lake Mills Scavenger Hunt",
-   "start": "2026-12-24T11:00",
-   "end": "2026-12-24T13:00",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/lake-mills-scavenger-hunt-tickets-1997728605035",
-   "where": "Commons Park",
-   "addr": "100 North Main Street",
-   "zip": "53551",
-   "summary": "Explore the hidden gems of the town while getting creative and having fun!",
-   "tags": [
-    "Other",
-    "Travel & Outdoor"
-   ],
-   "free": null,
-   "kind": "outdoors",
-   "reach": "car",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Holiday Tea at The Pfister",
-   "start": "2026-12-24T11:00",
-   "end": "",
-   "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/holiday-tea-at-the-pfister/18536/",
-   "where": "The Pfister Hotel",
-   "addr": "424 E. Wisconsin Avenue",
-   "zip": "53202",
-   "summary": "",
-   "tags": [
-    "Food & Drink"
-   ],
-   "run_through": "2026-12-31",
-   "free": false,
-   "kind": "food",
-   "reach": "bus",
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "A Christmas Carol",
-   "start": "2026-12-24T12:00",
-   "end": "2026-12-24T12:00",
-   "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/a-christmas-carol/23031/",
-   "where": "Pabst Theater",
-   "addr": "144 E. Wells Street",
-   "zip": "53202",
-   "summary": "",
-   "tags": [
-    "Performing Arts & Theater",
-    "Arts & Culture",
-    "Family Friendly"
-   ],
-   "free": false,
-   "kind": "theater",
-   "reach": "bus",
-   "via": "source",
-   "src": "visit-milwaukee",
-   "also": [
-    "urban-milwaukee-calendar"
-   ]
-  },
-  {
-   "title": "The Nutcracker",
-   "start": "2026-12-24T13:00",
-   "end": "2026-12-24T13:00",
-   "all_day": false,
-   "url": "https://urbanmilwaukee.com/event/the-nutcracker-29/",
-   "where": "Marcus Performing Arts Center, Uihlein Hall",
-   "addr": "929 N. Water St.",
-   "zip": "53202",
-   "summary": "The most familiar of beloved holiday traditions is transformed into a wondrous dreamscape in Michael Pink’s The Nutcracker: Drosselmeyer’s Imaginarium.",
-   "tags": [],
-   "kind": "theater",
-   "reach": "bus",
-   "free": null,
-   "via": "source",
-   "src": "urban-milwaukee-calendar"
-  },
-  {
-   "title": "DR. SEUSS'S HOW THE GRINCH STOLE CHRISTMAS!",
-   "start": "2026-12-24T13:00",
-   "end": "2026-12-24T13:00",
-   "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/dr-seusss-how-the-grinch-stole-christmas!/20973/",
-   "where": "First Stage",
-   "addr": "Marcus Center's Todd Wehr Theater: 121 E State Street, Milwaukee, WI 53202",
-   "zip": "53212",
-   "summary": "",
-   "tags": [
-    "Performing Arts & Theater",
-    "Arts & Culture",
-    "Family Friendly"
-   ],
-   "run_through": "2026-12-27",
-   "free": false,
-   "kind": "theater",
-   "reach": "bus",
-   "via": "source",
-   "src": "visit-milwaukee",
-   "also": [
-    "urban-milwaukee-calendar"
-   ]
-  },
-  {
-   "title": "Christmas Eve: Drinks with the Owners + Christopher's Project",
-   "start": "2026-12-24T16:00",
-   "end": "2026-12-24T22:00",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/christmas-eve-drinks-with-the-owners-christophers-project-tickets-2007664128453",
-   "where": "The Argo",
-   "addr": "334 East Silver Spring Drive",
-   "zip": "53217",
-   "summary": "Owners Adam and Josh are behind the bar at 4 PM. Live music from Christopher's Project, 6–8 PM. Kitchen closed!",
-   "tags": [
-    "Music"
-   ],
-   "free": null,
-   "kind": "music",
-   "reach": "car",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Private Christmas Lights Tour of Milwaukee by Car",
-   "start": "2026-12-24T16:00",
-   "end": "2026-12-24T18:00",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/private-christmas-lights-tour-of-milwaukee-by-car-tickets-2006654807547",
-   "where": "Daniel W. Hoan Memorial Bridge",
-   "addr": "Interstate 794",
-   "zip": "53202",
-   "summary": "Embark on a magical journey through the heart of Milwaukee with our 2-hour private Christmas Lights tour.",
-   "tags": [
-    "Travel",
-    "Travel & Outdoor",
-    "Tour"
-   ],
-   "free": null,
-   "kind": "outdoors",
-   "reach": "bus",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Christmas Eve Dinner",
-   "start": "2026-12-24T16:00",
-   "end": "2026-12-24T21:00",
-   "all_day": false,
-   "url": "https://radiomilwaukee.org/community-calendar/event/christmas-eve-dinner-14-09-2026-16-20-59",
-   "where": "Milwaukee ChopHouse",
-   "addr": "",
-   "zip": "",
-   "summary": "Join us for a special three-course prix fixe dinner featuring festive seasonal flavors, elevated holiday favorites, and decadent desserts. Our regular menu will also be available, giving you the…",
-   "tags": [
-    "Food/Drink"
-   ],
-   "kind": "food",
-   "reach": "bus",
-   "free": null,
-   "via": "org",
-   "org": "radio-milwaukee",
-   "also": [
-    "visit-milwaukee"
-   ]
-  },
-  {
-   "title": "Just a Little Cocoa with 'Twas the Nite",
-   "start": "2026-12-24T18:00",
-   "end": "",
-   "all_day": false,
-   "url": "https://radiomilwaukee.org/community-calendar/event/just-a-little-cocoa-with-twas-the-nite-07-12-2026-17-22-15",
-   "where": "Busby's",
-   "addr": "",
-   "zip": "",
-   "summary": "Christmas Eve, Thu Dec 24: open 6 PM to Midnite. A holiday hot chocolate pop-up inside Busby's in Bay View. Peter makes the hot chocolate and crullers by hand. The cup: Valrhona chocolate and oat…",
-   "tags": [
-    "Food/Drink"
-   ],
-   "kind": "food",
-   "reach": "bus",
-   "free": null,
-   "via": "org",
-   "org": "radio-milwaukee"
-  },
-  {
-   "title": "Red Cross BLS CPR and AED Class in Milwaukee",
-   "start": "2026-12-24T18:30",
-   "end": "2026-12-24T20:00",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/red-cross-bls-cpr-and-aed-class-in-milwaukee-tickets-2004460216466",
-   "where": "935 W Wisconsin Ave",
-   "addr": "935 West Wisconsin Avenue",
-   "zip": "53233",
-   "summary": "CPR Milwaukee teaches American Red Cross BLS CPR classes in Milwaukee, WI.",
-   "tags": [
-    "Medical",
-    "Health & Wellness"
-   ],
-   "free": null,
-   "kind": "talks",
-   "reach": "bus",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "Foodies + New Friends: Milwaukee | Single Friends Edition",
-   "start": "2026-12-24T19:00",
-   "end": "2026-12-24T22:00",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-milwaukee-single-friends-edition-tickets-1986653896283",
-   "where": "Restaurant of the Week",
-   "addr": "North Broadway",
-   "zip": "53202",
-   "summary": "Connect with other fun locals in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering.",
-   "tags": [
-    "Food",
-    "Food & Drink"
-   ],
-   "free": null,
-   "kind": "food",
-   "reach": "bus",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "R&B Jazz Social Thursdays at Freight 38",
-   "start": "2026-12-24T19:00",
-   "end": "2026-12-24T23:45",
-   "all_day": false,
-   "url": "https://www.eventbrite.com/e/rb-jazz-social-thursdays-at-freight-38-tickets-2001879834474",
-   "where": "Freight 38",
-   "addr": "838 South 1st Street",
-   "zip": "53204",
-   "summary": "Milwaukee, get ready for a brand-new Thursday night experience! Join us at Freight 38 for R&B Jazz Social Thursdays",
-   "tags": [
-    "Blues & Jazz",
-    "Music"
-   ],
-   "free": null,
-   "kind": "music",
-   "reach": "bus",
-   "via": "source",
-   "src": "eventbrite"
-  },
-  {
-   "title": "MKE Unplugged",
-   "start": "2026-12-24T19:00",
-   "end": "",
-   "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/mke-unplugged/20252/",
-   "where": "Shank Hall",
-   "addr": "1434 N. Farwell Avenue",
-   "zip": "",
-   "summary": "Recurring daily",
-   "tags": [
-    "LIVE Music"
-   ],
-   "free": false,
-   "kind": "music",
-   "reach": null,
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
   {
    "title": "Museum Closed",
    "start": "2026-12-25",
@@ -1691,7 +1215,6 @@
    "via": "org",
    "org": "radio-milwaukee",
    "also": [
-    "eventbrite",
     "visit-milwaukee"
    ]
   },
@@ -4027,19 +3550,19 @@
    "start": "2026-12-31T11:00",
    "end": "2026-12-31T22:00",
    "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/new-years-around-the-world/23215/",
-   "where": "The Explorium Brewpub Southridge",
-   "addr": "5300 S. 76th Street",
-   "zip": "53129",
+   "url": "https://www.visitmilwaukee.org/event/new-years-around-the-world/23216/",
+   "where": "",
+   "addr": "",
+   "zip": "",
    "summary": "",
    "tags": [
-    "Food & Drink",
     "Breweries",
-    "Family Friendly"
+    "Family Friendly",
+    "Free"
    ],
    "free": true,
-   "kind": "food",
-   "reach": "car",
+   "kind": "community",
+   "reach": null,
    "via": "source",
    "src": "visit-milwaukee"
   },
@@ -4401,7 +3924,6 @@
    "via": "org",
    "org": "radio-milwaukee",
    "also": [
-    "eventbrite",
     "visit-milwaukee"
    ]
   },
@@ -5737,26 +5259,27 @@
    "org": "radio-milwaukee"
   },
   {
-   "title": "N/A DAY 2027: A Dry January Beverage Festival",
+   "title": "N/A Day 2027: A Dry January Beverage Festival",
    "start": "2027-01-03T12:00",
    "end": "2027-01-03T16:00",
    "all_day": false,
-   "url": "https://www.eventbrite.com/e/na-day-2027-a-dry-january-beverage-festival-tickets-2005737351411",
+   "url": "https://www.visitmilwaukee.org/event/n-a-day-2027%3a-a-dry-january-beverage-festival/23254/",
    "where": "The Cooperage",
-   "addr": "822 South Water Street",
+   "addr": "822 S. Water Street",
    "zip": "53204",
    "summary": "",
    "tags": [
-    "Other",
-    "Food & Drink"
+    "Festival",
+    "Breweries",
+    "Community"
    ],
    "free": false,
-   "kind": "food",
+   "kind": "music",
    "reach": "bus",
    "via": "source",
-   "src": "eventbrite",
+   "src": "visit-milwaukee",
    "also": [
-    "visit-milwaukee"
+    "eventbrite"
    ]
   },
   {
@@ -7325,6 +6848,26 @@
    "src": "eventbrite"
   },
   {
+   "title": "Jane Wiedlin, author of TMI: Memoirs of a Go-Go, in conversation with Travis Kasperbauer",
+   "start": "2027-01-12",
+   "end": "",
+   "all_day": true,
+   "url": "https://boswellbooks.com/event/2027-01-12/wiedlin-tmi-go-go",
+   "where": "",
+   "addr": "",
+   "zip": "",
+   "summary": "",
+   "tags": [
+    "Offsite"
+   ],
+   "time_unknown": true,
+   "free": null,
+   "kind": "books",
+   "reach": "walk",
+   "via": "org",
+   "org": "boswell"
+  },
+  {
    "title": "ACOTAR 7 Release Day Reading Party",
    "start": "2027-01-12T09:00",
    "end": "2027-01-12T12:00",
@@ -7423,28 +6966,6 @@
    "reach": "walk",
    "via": "org",
    "org": "mpl"
-  },
-  {
-   "title": "Jane Wiedlin, author of TMI: Memoirs of a Go-Go, in conversation with Travis Kasperbauer",
-   "start": "2027-01-12T18:30",
-   "end": "2027-01-12T19:30",
-   "all_day": false,
-   "url": "https://boswellbooks.com/event/2027-01-12/wiedlin-tmi-go-go",
-   "where": "",
-   "addr": "",
-   "zip": "",
-   "summary": "",
-   "tags": [
-    "Offsite"
-   ],
-   "free": null,
-   "kind": "books",
-   "reach": "walk",
-   "via": "org",
-   "org": "boswell",
-   "also": [
-    "eventbrite"
-   ]
   },
   {
    "title": "The Well Nourished Book Club at The Well Red Damsel",
@@ -7838,27 +7359,25 @@
    "org": "boswell"
   },
   {
-   "title": "Café Con Arte: Process: Hecho a Mano",
+   "title": "Café con Arte: Process: Hecho a Mano by Whitney Salgado",
    "start": "2027-01-15T08:30",
    "end": "2027-01-15T09:30",
    "all_day": false,
-   "url": "https://www.eventbrite.com/e/cafe-con-arte-process-hecho-a-mano-tickets-1993563904303",
+   "url": "https://www.visitmilwaukee.org/event/caf%c3%a9-con-arte%3a-process%3a-hecho-a-mano-by-whitney-salgado/20401/",
    "where": "Latino Arts, Inc.",
-   "addr": "1028 South 9th Street",
+   "addr": "1028 S. 9th Street",
    "zip": "53204",
-   "summary": "Tour our exhibit, Process: Hecho a Mano by Whitney Saldagdo, all while enjoying hot coffee and fresh churros!",
+   "summary": "",
    "tags": [
-    "Fine Art",
-    "Performing & Visual Arts",
-    "Tour"
+    "Galleries & Exhibitions"
    ],
    "free": false,
    "kind": "art",
    "reach": "bus",
    "via": "source",
-   "src": "eventbrite",
+   "src": "visit-milwaukee",
    "also": [
-    "visit-milwaukee"
+    "eventbrite"
    ]
   },
   {
@@ -9013,6 +8532,24 @@
    "src": "visit-milwaukee"
   },
   {
+   "title": "Jessie Garcia, author of Bad Honeymoon",
+   "start": "2027-01-19",
+   "end": "",
+   "all_day": true,
+   "url": "https://boswellbooks.com/event/2027-01-19/garcia-bad-honeymoon",
+   "where": "",
+   "addr": "",
+   "zip": "",
+   "summary": "",
+   "tags": [],
+   "time_unknown": true,
+   "free": null,
+   "kind": "books",
+   "reach": "walk",
+   "via": "org",
+   "org": "boswell"
+  },
+  {
    "title": "ChatGPT Unlocked",
    "start": "2027-01-19T10:30",
    "end": "2027-01-19T12:30",
@@ -9110,26 +8647,6 @@
    "reach": "bus",
    "via": "org",
    "org": "mpl"
-  },
-  {
-   "title": "Jessie Garcia, author of Bad Honeymoon",
-   "start": "2027-01-19T18:30",
-   "end": "2027-01-19T19:30",
-   "all_day": false,
-   "url": "https://boswellbooks.com/event/2027-01-19/garcia-bad-honeymoon",
-   "where": "",
-   "addr": "",
-   "zip": "",
-   "summary": "",
-   "tags": [],
-   "free": null,
-   "kind": "books",
-   "reach": "walk",
-   "via": "org",
-   "org": "boswell",
-   "also": [
-    "eventbrite"
-   ]
   },
   {
    "title": "John Proctor Is the Villain - Audio Described Performance",
@@ -12666,9 +12183,9 @@
   {
    "title": "2027 Wonderful World of Weddings",
    "start": "2027-01-31T10:00",
-   "end": "",
+   "end": "2027-01-31T15:00",
    "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/2027-wonderful-world-of-weddings/22557/",
+   "url": "https://www.visitmilwaukee.org/event/2027-wonderful-world-of-weddings/22511/",
    "where": "Exposition Center at the Wisconsin State Fair Park",
    "addr": "8200 W Greenfield Ave",
    "zip": "53214",
@@ -12924,6 +12441,28 @@
    "src": "visit-milwaukee"
   },
   {
+   "title": "The Pat Murphy Tour",
+   "start": "2027-01-31T19:00",
+   "end": "2027-01-31T19:00",
+   "all_day": false,
+   "url": "https://urbanmilwaukee.com/event/the-pat-murphy-tour/",
+   "where": "Miller High Life Theater",
+   "addr": "500 W. Kilbourn Ave.",
+   "zip": "53203",
+   "summary": "See Pat Murphy live onstage, sharing memorable stories from his baseball career, behind-the-scenes moments with the Milwaukee Brewers, and personal reflections on the team’s remarkable 2026 season.",
+   "tags": [
+    "Sports"
+   ],
+   "kind": "sports",
+   "reach": "bus",
+   "free": false,
+   "via": "source",
+   "src": "urban-milwaukee-calendar",
+   "also": [
+    "visit-milwaukee"
+   ]
+  },
+  {
    "title": "MKE Unplugged",
    "start": "2027-01-31T19:00",
    "end": "",
@@ -12939,25 +12478,6 @@
    "free": false,
    "kind": "music",
    "reach": null,
-   "via": "source",
-   "src": "visit-milwaukee"
-  },
-  {
-   "title": "The Pat Murphy Tour",
-   "start": "2027-01-31T19:00",
-   "end": "2027-01-31T21:00",
-   "all_day": false,
-   "url": "https://www.visitmilwaukee.org/event/the-pat-murphy-tour/22882/",
-   "where": "Miller High Life Theatre",
-   "addr": "500 W. Kilbourn Avenue",
-   "zip": "53203",
-   "summary": "",
-   "tags": [
-    "Community"
-   ],
-   "free": false,
-   "kind": "theater",
-   "reach": "bus",
    "via": "source",
    "src": "visit-milwaukee"
   },
@@ -12984,24 +12504,25 @@
   {
    "title": "Skerryvore",
    "start": "2027-01-31T20:00",
-   "end": "2027-01-31T22:00",
+   "end": "",
    "all_day": false,
-   "url": "https://www.eventbrite.com/e/skerryvore-tickets-1992672365687",
-   "where": "The Argo | The Venue",
-   "addr": "334 East Silver Spring Drive",
+   "url": "https://www.visitmilwaukee.org/event/skerryvore/21053/",
+   "where": "The Argo",
+   "addr": "334 E. Silver Spring Drive",
    "zip": "53217",
-   "summary": "Join us for an unforgettable night of live music featuring modern Scottish folk-rock band Skerryvore.",
+   "summary": "",
    "tags": [
-    "Folk",
-    "Music"
+    "LIVE Music",
+    "Nightlife",
+    "Community"
    ],
    "free": null,
    "kind": "music",
    "reach": "car",
    "via": "source",
-   "src": "eventbrite",
+   "src": "visit-milwaukee",
    "also": [
-    "visit-milwaukee"
+    "eventbrite"
    ]
   },
   {
@@ -14530,6 +14051,23 @@
    "src": "urban-milwaukee-calendar"
   },
   {
+   "title": "Drop-In Tour: Art by Artists of the African Diaspora",
+   "start": "2027-02-06T14:00",
+   "end": "2027-02-06T15:00",
+   "all_day": false,
+   "url": "https://mam.org/events/event/drop-in-tour-african-diaspora/2027-02-06/",
+   "where": "Milwaukee Art Museum",
+   "addr": "700 N. Art Museum Drive",
+   "zip": "53202",
+   "summary": "This month explore art of the African diasporas through themes of identity, community, resilience, and creative expression.",
+   "tags": [],
+   "kind": "art",
+   "reach": "bus",
+   "free": null,
+   "via": "org",
+   "org": "mam"
+  },
+  {
    "title": "The Sound of Julie",
    "start": "2027-02-06T14:30",
    "end": "2027-02-06T16:30",
@@ -14838,6 +14376,27 @@
    "src": "visit-milwaukee"
   },
   {
+   "title": "Drop-In Art Making: Art Studio",
+   "start": "2027-02-07T10:00",
+   "end": "2027-02-07T16:00",
+   "all_day": false,
+   "url": "https://mam.org/events/event/art-studio/2027-02-07/",
+   "where": "Milwaukee Art Museum",
+   "addr": "700 N. Art Museum Drive",
+   "zip": "53202",
+   "summary": "Drop in for family art-making activities inspired by the Museum’s collection and exhibitions.",
+   "tags": [
+    "Art Studio",
+    "Free with Admission",
+    "In-Person"
+   ],
+   "kind": "art",
+   "reach": "bus",
+   "free": null,
+   "via": "org",
+   "org": "mam"
+  },
+  {
    "title": "Big Dog's \"Pop-Up\" Trading Card Show",
    "start": "2027-02-07T10:00",
    "end": "2027-02-07T15:00",
@@ -14894,6 +14453,26 @@
    "free": null,
    "via": "source",
    "src": "urban-milwaukee-calendar"
+  },
+  {
+   "title": "Drop-In Tours: Built to Inspire: Architecture and Collection Highlights",
+   "start": "2027-02-07T14:00",
+   "end": "2027-02-07T15:00",
+   "all_day": false,
+   "url": "https://mam.org/events/event/drop-in-tours-built-to-inspire/2027-02-07/",
+   "where": "Milwaukee Art Museum",
+   "addr": "700 N. Art Museum Drive",
+   "zip": "53202",
+   "summary": "Begin your docent-led tour with a celebration by exploring “Built to Inspire.“",
+   "tags": [
+    "Built to Inspire",
+    "Drop-In Tours"
+   ],
+   "kind": "art",
+   "reach": "bus",
+   "free": null,
+   "via": "org",
+   "org": "mam"
   },
   {
    "title": "Milwaukee Men's Basketball vs. Green Bay",
@@ -15422,7 +15001,6 @@
    "via": "source",
    "src": "urban-milwaukee-calendar",
    "also": [
-    "eventbrite",
     "visit-milwaukee"
    ]
   },
@@ -18484,6 +18062,150 @@
    "reach": null,
    "via": "source",
    "src": "visit-milwaukee"
+  },
+  {
+   "title": "Mark Siegel, Director of First Second Books and 23rd Street Books",
+   "start": "2027-02-23",
+   "end": "",
+   "all_day": true,
+   "url": "https://boswellbooks.com/event/2027-02-23/siegel-first-second-23rd",
+   "where": "",
+   "addr": "",
+   "zip": "",
+   "summary": "",
+   "tags": [],
+   "time_unknown": true,
+   "free": null,
+   "kind": "books",
+   "reach": "walk",
+   "via": "org",
+   "org": "boswell"
+  },
+  {
+   "title": "MKE MVP",
+   "start": "2027-02-23",
+   "end": "",
+   "all_day": true,
+   "url": "https://www.visitmilwaukee.org/event/mke-mvp/23036/",
+   "where": "Stackner Cabaret",
+   "addr": "108 East Wells Street",
+   "zip": "53202",
+   "summary": "",
+   "tags": [
+    "Food & Drink",
+    "LIVE Music",
+    "Performing Arts & Theater"
+   ],
+   "time_unknown": true,
+   "run_through": "2027-02-28",
+   "free": false,
+   "kind": "food",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "The Outsiders",
+   "start": "2027-02-23",
+   "end": "",
+   "all_day": true,
+   "url": "https://www.visitmilwaukee.org/event/the-outsiders/21894/",
+   "where": "Marcus Performing Arts Center",
+   "addr": "929 N. Water Street",
+   "zip": "53202",
+   "summary": "",
+   "tags": [
+    "Performing Arts & Theater",
+    "Arts & Culture",
+    "Milwaukee Theater District"
+   ],
+   "time_unknown": true,
+   "run_through": "2027-02-28",
+   "free": null,
+   "kind": "theater",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "Twelve Angry Men",
+   "start": "2027-02-23",
+   "end": "",
+   "all_day": true,
+   "url": "https://www.visitmilwaukee.org/event/twelve-angry-men/23039/",
+   "where": "Herro-Franke Studio Theater",
+   "addr": "108 East Wells Street",
+   "zip": "53202",
+   "summary": "",
+   "tags": [
+    "Performing Arts & Theater",
+    "Arts & Culture",
+    "Milwaukee Theater District"
+   ],
+   "time_unknown": true,
+   "run_through": "2027-02-28",
+   "free": false,
+   "kind": "theater",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "Tech-splanation @ MPL",
+   "start": "2027-02-23T12:00",
+   "end": "2027-02-23T13:30",
+   "all_day": false,
+   "url": "https://mpl.libnet.info/event/17865048",
+   "where": "Milwaukee Public Library Central Library",
+   "addr": "814 W Wisconsin Ave",
+   "zip": "53233",
+   "summary": "Do you have a question about your smartphone, tablet, or other electronic device? Need help accessing library resources? We can help!",
+   "tags": [
+    "Computer Classes & Technology"
+   ],
+   "free": true,
+   "kind": "talks",
+   "reach": "bus",
+   "via": "org",
+   "org": "mpl"
+  },
+  {
+   "title": "MKE Unplugged",
+   "start": "2027-02-23T19:00",
+   "end": "",
+   "all_day": false,
+   "url": "https://www.visitmilwaukee.org/event/mke-unplugged/20252/",
+   "where": "Shank Hall",
+   "addr": "1434 N. Farwell Avenue",
+   "zip": "",
+   "summary": "Recurring daily",
+   "tags": [
+    "LIVE Music"
+   ],
+   "free": false,
+   "kind": "music",
+   "reach": null,
+   "via": "source",
+   "src": "visit-milwaukee"
+  },
+  {
+   "title": "Marquette Men's Basketball vs Seton Hall",
+   "start": "2027-02-23T20:00",
+   "end": "",
+   "all_day": false,
+   "url": "https://www.visitmilwaukee.org/event/marquette-mens-basketball-vs-seton-hall/22054/",
+   "where": "Fiserv Forum",
+   "addr": "1111 N Vel R Phillips Ave",
+   "zip": "53203",
+   "summary": "",
+   "tags": [
+    "Spectator Sports"
+   ],
+   "free": null,
+   "kind": "sports",
+   "reach": "bus",
+   "via": "source",
+   "src": "visit-milwaukee"
   }
  ],
  "posts": [
@@ -18520,26 +18242,26 @@
  ],
  "counts": {
   "kinds": {
-   "music": 161,
-   "theater": 156,
+   "music": 160,
+   "theater": 153,
    "comedy": 39,
    "film": 0,
    "art": 84,
    "talks": 59,
-   "books": 23,
+   "books": 24,
    "markets": 10,
-   "outdoors": 47,
-   "food": 131,
-   "sports": 55,
+   "outdoors": 44,
+   "food": 123,
+   "sports": 57,
    "family": 49,
-   "community": 84
+   "community": 83
   },
   "reach": {
-   "walk": 83,
-   "bus": 598,
-   "car": 155,
-   "unknown": 61
+   "walk": 84,
+   "bus": 589,
+   "car": 149,
+   "unknown": 62
   },
-  "free": 160
+  "free": 159
  }
 }
